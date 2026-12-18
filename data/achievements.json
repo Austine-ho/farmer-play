@@ -1,0 +1,571 @@
+{
+ "items": [
+  {
+   "id": "first_harvest",
+   "name": "第一次收成",
+   "desc": "收成任何 1 個東西",
+   "type": "total",
+   "key": "",
+   "n": 1,
+   "reward": 100
+  },
+  {
+   "id": "harvest_100",
+   "name": "小有收穫",
+   "desc": "累計收成 100 個",
+   "type": "total",
+   "key": "",
+   "n": 100,
+   "reward": 500
+  },
+  {
+   "id": "harvest_1000",
+   "name": "豐收之王",
+   "desc": "累計收成 1000 個",
+   "type": "total",
+   "key": "",
+   "n": 1000,
+   "reward": 5000
+  },
+  {
+   "id": "first_giant",
+   "name": "這也太大",
+   "desc": "收成 1 個巨型作物",
+   "type": "prefix",
+   "key": "giant_",
+   "n": 1,
+   "reward": 1000
+  },
+  {
+   "id": "giant_10",
+   "name": "巨物獵人",
+   "desc": "收成 10 個巨型作物",
+   "type": "prefix",
+   "key": "giant_",
+   "n": 10,
+   "reward": 8000
+  },
+  {
+   "id": "giant_kinds",
+   "name": "巨型圖鑑",
+   "desc": "收成 6 種不同的巨型作物",
+   "type": "kinds",
+   "key": "giant_",
+   "n": 6,
+   "reward": 20000
+  },
+  {
+   "id": "crop_kinds_10",
+   "name": "什麼都種",
+   "desc": "收成過 10 種作物",
+   "type": "cropkinds",
+   "key": "",
+   "n": 10,
+   "reward": 1500
+  },
+  {
+   "id": "crop_kinds_28",
+   "name": "作物博士",
+   "desc": "收成過全部 28 種作物",
+   "type": "cropkinds",
+   "key": "",
+   "n": 28,
+   "reward": 30000
+  },
+  {
+   "id": "mush_kinds",
+   "name": "菇菇專家",
+   "desc": "收成過全部 12 種蘑菇",
+   "type": "mushkinds",
+   "key": "",
+   "n": 12,
+   "reward": 12000
+  },
+  {
+   "id": "money_10k",
+   "name": "第一桶金",
+   "desc": "累計出貨收入 1 萬元",
+   "type": "earned",
+   "key": "",
+   "n": 10000,
+   "reward": 1000
+  },
+  {
+   "id": "money_100k",
+   "name": "地方富豪",
+   "desc": "累計出貨收入 10 萬元",
+   "type": "earned",
+   "key": "",
+   "n": 100000,
+   "reward": 10000
+  },
+  {
+   "id": "money_1m",
+   "name": "農業大亨",
+   "desc": "累計出貨收入 100 萬元",
+   "type": "earned",
+   "key": "",
+   "n": 1000000,
+   "reward": 100000
+  },
+  {
+   "id": "animals_5",
+   "name": "小小牧場",
+   "desc": "同時養 5 隻動物",
+   "type": "animals",
+   "key": "",
+   "n": 5,
+   "reward": 1000
+  },
+  {
+   "id": "animals_20",
+   "name": "動物王國",
+   "desc": "同時養 20 隻動物",
+   "type": "animals",
+   "key": "",
+   "n": 20,
+   "reward": 10000
+  },
+  {
+   "id": "first_mega",
+   "name": "牠怎麼變這麼大",
+   "desc": "養出第一隻巨大化動物",
+   "type": "megas",
+   "key": "",
+   "n": 1,
+   "reward": 5000
+  },
+  {
+   "id": "all_mega",
+   "name": "傳說牧場主",
+   "desc": "養出咕咕巨雞王、方塊巨型乳牛、雲朵綿羊、九尾靈狐",
+   "type": "megaset",
+   "key": "",
+   "n": 4,
+   "reward": 50000
+  },
+  {
+   "id": "wild_3",
+   "name": "山林之友",
+   "desc": "捕捉 3 種不同的野生動物",
+   "type": "wildkinds",
+   "key": "",
+   "n": 3,
+   "reward": 3000
+  },
+  {
+   "id": "wild_6",
+   "name": "野生動物園",
+   "desc": "捕捉全部 6 種野生動物",
+   "type": "wildkinds",
+   "key": "",
+   "n": 6,
+   "reward": 15000
+  },
+  {
+   "id": "boss_1",
+   "name": "池中霸主",
+   "desc": "任一池子誕生霸主",
+   "type": "bosses",
+   "key": "",
+   "n": 1,
+   "reward": 8000
+  },
+  {
+   "id": "boss_3",
+   "name": "三池霸主",
+   "desc": "三個池子都養出霸主",
+   "type": "bosses",
+   "key": "",
+   "n": 3,
+   "reward": 40000
+  },
+  {
+   "id": "sea_14",
+   "name": "海洋觀察家",
+   "desc": "見過 14 種魚蝦貝",
+   "type": "seakinds",
+   "key": "",
+   "n": 14,
+   "reward": 3000
+  },
+  {
+   "id": "sea_28",
+   "name": "海洋博士",
+   "desc": "見過全部 28 種魚蝦貝",
+   "type": "seakinds",
+   "key": "",
+   "n": 28,
+   "reward": 30000
+  },
+  {
+   "id": "fish_20",
+   "name": "釣魚好手",
+   "desc": "累計釣到 20 條魚",
+   "type": "stat",
+   "key": "fished",
+   "n": 20,
+   "reward": 2000
+  },
+  {
+   "id": "dive_30",
+   "name": "深海獵人",
+   "desc": "累計潛水捕獲 30 隻",
+   "type": "stat",
+   "key": "dived",
+   "n": 30,
+   "reward": 3000
+  },
+  {
+   "id": "floor_home_5",
+   "name": "五層樓豪宅",
+   "desc": "把家蓋到 5 樓",
+   "type": "floor",
+   "key": "home",
+   "n": 5,
+   "reward": 30000
+  },
+  {
+   "id": "floor_barn_5",
+   "name": "摩天農舍",
+   "desc": "把農舍蓋到 5 樓",
+   "type": "floor",
+   "key": "barn",
+   "n": 5,
+   "reward": 30000
+  },
+  {
+   "id": "floor_coop_5",
+   "name": "摩天雞樓",
+   "desc": "把養雞樓蓋到 5 樓",
+   "type": "floor",
+   "key": "coop",
+   "n": 5,
+   "reward": 30000
+  },
+  {
+   "id": "vehicle_1",
+   "name": "有車階級",
+   "desc": "買下第一台載具",
+   "type": "vehicles",
+   "key": "",
+   "n": 1,
+   "reward": 500
+  },
+  {
+   "id": "harvester",
+   "name": "終極農夫",
+   "desc": "買下終極吸塵採收車",
+   "type": "hasvehicle",
+   "key": "harvester",
+   "n": 1,
+   "reward": 20000
+  },
+  {
+   "id": "furn_5",
+   "name": "居家達人",
+   "desc": "擺出 5 件家具",
+   "type": "placed",
+   "key": "",
+   "n": 5,
+   "reward": 2000
+  },
+  {
+   "id": "furn_kinds_12",
+   "name": "室內設計師",
+   "desc": "做過 12 種家具",
+   "type": "prefixkinds",
+   "key": "furn_",
+   "n": 12,
+   "reward": 15000
+  },
+  {
+   "id": "cook_5",
+   "name": "新手廚師",
+   "desc": "做過 5 種料理",
+   "type": "prefixkinds",
+   "key": "dish_",
+   "n": 5,
+   "reward": 1500
+  },
+  {
+   "id": "cook_30",
+   "name": "料理鐵人",
+   "desc": "做過全部 30 種料理",
+   "type": "prefixkinds",
+   "key": "dish_",
+   "n": 30,
+   "reward": 40000
+  },
+  {
+   "id": "friend_1",
+   "name": "第一個朋友",
+   "desc": "和 1 位村民達到 5 顆心",
+   "type": "friends5",
+   "key": "",
+   "n": 1,
+   "reward": 1000
+  },
+  {
+   "id": "friend_all",
+   "name": "萬人迷",
+   "desc": "和全部 14 位村民達到 5 顆心",
+   "type": "friends5",
+   "key": "",
+   "n": 14,
+   "reward": 30000
+  },
+  {
+   "id": "bestie",
+   "name": "一生的摯友",
+   "desc": "和 1 位村民達到 10 顆心",
+   "type": "friends10",
+   "key": "",
+   "n": 1,
+   "reward": 10000
+  },
+  {
+   "id": "quest_5",
+   "name": "熱心助人",
+   "desc": "完成 5 個委託",
+   "type": "stat",
+   "key": "quests",
+   "n": 5,
+   "reward": 1500
+  },
+  {
+   "id": "quest_50",
+   "name": "村裡的英雄",
+   "desc": "完成 50 個委託",
+   "type": "stat",
+   "key": "quests",
+   "n": 50,
+   "reward": 25000
+  },
+  {
+   "id": "miner",
+   "name": "礦工魂",
+   "desc": "累計敲到 30 個礦石",
+   "type": "mined",
+   "key": "",
+   "n": 30,
+   "reward": 3000
+  },
+  {
+   "id": "forager",
+   "name": "採集家",
+   "desc": "採集過 12 種野外素材",
+   "type": "foragekinds",
+   "key": "",
+   "n": 12,
+   "reward": 6000
+  },
+  {
+   "id": "year_1",
+   "name": "農場一週年",
+   "desc": "度過第一年",
+   "type": "day",
+   "key": "",
+   "n": 57,
+   "reward": 5000
+  },
+  {
+   "id": "year_3",
+   "name": "老農夫",
+   "desc": "度過三年",
+   "type": "day",
+   "key": "",
+   "n": 169,
+   "reward": 30000
+  },
+  {
+   "id": "valves",
+   "name": "水電行家",
+   "desc": "修好下水道三個水閥",
+   "type": "stat",
+   "key": "valves",
+   "n": 3,
+   "reward": 5000
+  },
+  {
+   "id": "museum_6",
+   "name": "小小收藏家",
+   "desc": "捐 6 件寶物給博物館",
+   "type": "stat",
+   "key": "museum",
+   "n": 6,
+   "reward": 5000
+  },
+  {
+   "id": "museum_all",
+   "name": "鎮館之寶",
+   "desc": "把博物館的展示櫃擺滿",
+   "type": "stat",
+   "key": "museum",
+   "n": 24,
+   "reward": 50000
+  },
+  {
+   "id": "orders_10",
+   "name": "人氣供應商",
+   "desc": "完成 10 張餐廳訂單",
+   "type": "stat",
+   "key": "orders",
+   "n": 10,
+   "reward": 6000
+  },
+  {
+   "id": "aged_10",
+   "name": "釀酒師",
+   "desc": "在地下室熟成 10 桶",
+   "type": "stat",
+   "key": "aged",
+   "n": 10,
+   "reward": 8000
+  },
+  {
+   "id": "sailor",
+   "name": "出海去",
+   "desc": "坐船到椰子島",
+   "type": "stat",
+   "key": "sailed",
+   "n": 1,
+   "reward": 1000
+  },
+  {
+   "id": "safe",
+   "name": "爺爺的秘密",
+   "desc": "打開地下室的保險箱",
+   "type": "stat",
+   "key": "safe",
+   "n": 1,
+   "reward": 3000
+  },
+  {
+   "id": "whack_20",
+   "name": "打地鼠高手",
+   "desc": "打地鼠一局拿到 60 分",
+   "type": "stat",
+   "key": "whackBest",
+   "n": 60,
+   "reward": 4000
+  },
+  {
+   "id": "stargazer",
+   "name": "觀星人",
+   "desc": "用望遠鏡抓到 30 顆流星",
+   "type": "stat",
+   "key": "stars",
+   "n": 30,
+   "reward": 6000
+  },
+  {
+   "id": "plush_all",
+   "name": "娃娃收藏家",
+   "desc": "夾到 7 種不同的娃娃",
+   "type": "stat",
+   "key": "plushKinds",
+   "n": 7,
+   "reward": 8000
+  },
+  {
+   "id": "panner",
+   "name": "淘金客",
+   "desc": "在溪邊淘金 50 次",
+   "type": "stat",
+   "key": "panned",
+   "n": 50,
+   "reward": 5000
+  },
+  {
+   "id": "valley",
+   "name": "掉進另一個世界",
+   "desc": "發現神秘山谷",
+   "type": "stat",
+   "key": "valley",
+   "n": 1,
+   "reward": 3000
+  },
+  {
+   "id": "dino_3",
+   "name": "恐龍飼育員",
+   "desc": "養 3 種恐龍",
+   "type": "stat",
+   "key": "dinoKinds",
+   "n": 3,
+   "reward": 10000
+  },
+  {
+   "id": "dino_10",
+   "name": "侏羅紀農場",
+   "desc": "十種恐龍全部養過",
+   "type": "stat",
+   "key": "dinoKinds",
+   "n": 10,
+   "reward": 100000
+  },
+  {
+   "id": "secret",
+   "name": "書架後面",
+   "desc": "找到妖精的密道",
+   "type": "stat",
+   "key": "secret",
+   "n": 1,
+   "reward": 5000
+  },
+  {
+   "id": "finland",
+   "name": "聖誕村的客人",
+   "desc": "抵達芬蘭聖誕村",
+   "type": "stat",
+   "key": "finland",
+   "n": 1,
+   "reward": 5000
+  },
+  {
+   "id": "elf_1",
+   "name": "第一位管家",
+   "desc": "請到一位小精靈管家",
+   "type": "stat",
+   "key": "elves",
+   "n": 1,
+   "reward": 5000
+  },
+  {
+   "id": "elf_5",
+   "name": "精靈大隊",
+   "desc": "請到 5 位小精靈管家",
+   "type": "stat",
+   "key": "elves",
+   "n": 5,
+   "reward": 30000
+  },
+  {
+   "id": "santa_5",
+   "name": "乖寶寶",
+   "desc": "從聖誕老人手上拿到 5 次禮物",
+   "type": "stat",
+   "key": "santa",
+   "n": 5,
+   "reward": 8000
+  },
+  {
+   "id": "toys_10",
+   "name": "玩具工匠",
+   "desc": "做出 10 個玩具",
+   "type": "stat",
+   "key": "toys",
+   "n": 10,
+   "reward": 8000
+  },
+  {
+   "id": "trex_rider",
+   "name": "暴龍騎士",
+   "desc": "抓到暴龍，把牠當坐騎",
+   "type": "hasvehicle",
+   "key": "trex",
+   "n": 1,
+   "reward": 50000
+  }
+ ]
+}

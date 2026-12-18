@@ -1,0 +1,190 @@
+{
+ "items": [
+  {
+   "id": "seeds",
+   "name": "種子商店",
+   "note": "只賣當季的種子；菌種和營養液全年都有。",
+   "stock": [
+    "seeds",
+    "spores",
+    "item:nutrient"
+   ]
+  },
+  {
+   "id": "tools",
+   "name": "工具與潛水用品",
+   "note": "工具買一次就能一直用；捕捉道具是消耗品。",
+   "stock": [
+    "tool:chainsaw",
+    "tool:net",
+    "item:trap_net",
+    "item:trap_cage",
+    "item:sleep_fruit",
+    "tool:rod",
+    "item:bait",
+    "tool:divegear"
+   ]
+  },
+  {
+   "id": "ranch",
+   "name": "牧場用品店",
+   "note": "動物買了會直接送到你的養雞樓或農舍；魚苗送到對應的池子。",
+   "stock": [
+    "item:feed",
+    "item:premium_feed",
+    "tool:brush",
+    "tool:milker",
+    "tool:shears",
+    "animals",
+    "fry"
+   ]
+  },
+  {
+   "id": "vehicles",
+   "name": "載具行",
+   "note": "載具買了之後，在戶外按左上的載具鍵騎乘。",
+   "stock": [
+    "vehicles"
+   ]
+  },
+  {
+   "id": "merchant",
+   "name": "旅行商人的貨車",
+   "note": "每季 7 日、14 日才來擺攤。賣別季的種子和稀有貨，價格比較貴。",
+   "stock": [
+    "merchant"
+   ]
+  },
+  {
+   "id": "festival",
+   "name": "祭典攤位",
+   "note": "只有節慶當天才有的攤位。",
+   "stock": [
+    "item:candy_apple",
+    "item:mooncake",
+    "item:bait",
+    "item:premium_feed",
+    "item:nutrient"
+   ]
+  },
+  {
+   "id": "mall_food",
+   "name": "百貨超市",
+   "note": "大都會的超市，食材和加工品一應俱全。",
+   "stock": [
+    "item:premium_feed",
+    "item:nutrient",
+    "item:flour",
+    "item:rice_bag",
+    "item:chocolate",
+    "item:black_tea",
+    "item:roast_coffee",
+    "item:feed"
+   ]
+  },
+  {
+   "id": "mall_gift",
+   "name": "百貨禮品櫃",
+   "note": "送禮用的好東西。",
+   "stock": [
+    "item:plush",
+    "item:candy_apple",
+    "item:mooncake",
+    "item:cake",
+    "item:charm"
+   ]
+  },
+  {
+   "id": "mall_outdoor",
+   "name": "戶外用品櫃",
+   "note": "探險用的工具。",
+   "stock": [
+    "tool:pan",
+    "tool:shovel",
+    "tool:axe",
+    "tool:pickaxe",
+    "item:bait",
+    "item:trap_cage",
+    "item:sleep_fruit"
+   ]
+  },
+  {
+   "id": "cafe",
+   "name": "咖啡廳外帶",
+   "note": "蛋糕和咖啡豆可以帶走送人。",
+   "stock": [
+    "item:cake",
+    "item:roast_coffee",
+    "item:chocolate"
+   ]
+  },
+  {
+   "id": "arcade",
+   "name": "代幣櫃台",
+   "note": "代幣一枚 60 元。娃娃可以送人或賣掉。",
+   "stock": [
+    "item:arcade_token"
+   ]
+  },
+  {
+   "id": "pets",
+   "name": "寵物店",
+   "note": "外面買不到的動物和高級飼料。動物會直接送到農舍。",
+   "stock": [
+    "animal:goat:9000",
+    "animal:parrot:12000",
+    "animal:turtle:15000",
+    "item:premium_feed",
+    "item:trap_cage",
+    "item:sleep_fruit"
+   ]
+  },
+  {
+   "id": "cabin",
+   "name": "巡守小屋",
+   "note": "森林和溪邊用得到的東西。",
+   "stock": [
+    "tool:pan",
+    "tool:axe",
+    "item:bait",
+    "item:trap_net"
+   ]
+  },
+  {
+   "id": "island",
+   "name": "島民茅屋",
+   "note": "島上的特產。",
+   "stock": [
+    "item:coconut",
+    "item:banana",
+    "item:pineapple",
+    "item:roast_coffee"
+   ]
+  },
+  {
+   "id": "fairy",
+   "name": "花蜜小舖",
+   "note": "妖精的東西，外面買不到。恐龍瓜夏天才種得活。",
+   "stock": [
+    "item:fairy_dust",
+    "item:growth_powder",
+    "seed:dinomelon",
+    "item:sleep_fruit",
+    "item:trap_cage"
+   ]
+  },
+  {
+   "id": "candy",
+   "name": "糖果屋",
+   "note": "聖誕村的甜點。拐杖糖冬天才種得活。",
+   "stock": [
+    "item:hot_cocoa",
+    "item:gingerbread",
+    "item:elf_cookie",
+    "seed:candycane",
+    "item:santa_hat",
+    "item:sleep_fruit"
+   ]
+  }
+ ]
+}

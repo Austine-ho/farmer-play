@@ -1,0 +1,1080 @@
+{
+ "rules": {
+  "talk": 1,
+  "like": 3,
+  "love": 6,
+  "neutral": 1,
+  "perHeart": 5,
+  "maxHearts": 10,
+  "questsPerDay": 3
+ },
+ "items": [
+  {
+   "id": "mayor",
+   "name": "阿福伯",
+   "role": "村長",
+   "area": "city",
+   "x": 13,
+   "y": 10.2,
+   "color": "#8a5a2b",
+   "loves": [
+    "dish_tea_set",
+    "goldapple"
+   ],
+   "likes": [
+    "milk",
+    "egg",
+    "turnip"
+   ],
+   "lines": [
+    "今天天氣不錯，田裡還好嗎？",
+    "城裡的佈告欄有新委託，有空去看看。",
+    "聽說把九格同樣的作物養熟，會發生不可思議的事。"
+   ]
+  },
+  {
+   "id": "seedlady",
+   "name": "小芽",
+   "role": "種子商店老闆",
+   "area": "city",
+   "x": 7.5,
+   "y": 9.2,
+   "color": "#4fae6a",
+   "loves": [
+    "sunflower",
+    "tulip"
+   ],
+   "likes": [
+    "strawberry",
+    "herb",
+    "wild_flower"
+   ],
+   "lines": [
+    "每一季的種子都不一樣喔，換季記得來逛。",
+    "營養液是巨型作物的關鍵，九格都要施。",
+    "雨天不用澆水，可以放心去釣魚。"
+   ]
+  },
+  {
+   "id": "rancher",
+   "name": "大牛",
+   "role": "牧場用品店老闆",
+   "area": "city",
+   "x": 23.5,
+   "y": 9.2,
+   "color": "#b5653a",
+   "loves": [
+    "dish_cheese_pizza",
+    "wagyu_milk"
+   ],
+   "likes": [
+    "milk",
+    "cheese",
+    "wool"
+   ],
+   "lines": [
+    "動物每天餵、每天刷，愛心滿了就有機會巨大化。",
+    "特製飼料貴是貴，愛心長兩倍。",
+    "農舍滿了就去找阿磚擴建。"
+   ]
+  },
+  {
+   "id": "mechanic",
+   "name": "阿輪",
+   "role": "載具行老闆",
+   "area": "city",
+   "x": 7.5,
+   "y": 21.2,
+   "color": "#4a7fd0",
+   "loves": [
+    "gold_ore",
+    "dish_coffee_latte"
+   ],
+   "likes": [
+    "iron_ore",
+    "copper_ore",
+    "coal"
+   ],
+   "lines": [
+    "騎車進城只要一半時間。",
+    "終極採收車？那是我這輩子最得意的作品。",
+    "按住動作鍵可以噴氮氣喔。"
+   ]
+  },
+  {
+   "id": "toolsmith",
+   "name": "鐵叔",
+   "role": "工具店老闆",
+   "area": "city",
+   "x": 23.5,
+   "y": 21.2,
+   "color": "#6b6f7a",
+   "loves": [
+    "crystal",
+    "dish_chili_hotpot"
+   ],
+   "likes": [
+    "iron_ore",
+    "stone",
+    "coal"
+   ],
+   "lines": [
+    "好工具用一輩子。",
+    "山上的礦石敲下來可以賣，也能蓋房子。",
+    "釣竿和潛水裝備我這裡都有。"
+   ]
+  },
+  {
+   "id": "builder",
+   "name": "阿磚",
+   "role": "建設公司老闆",
+   "area": "city",
+   "x": 30,
+   "y": 9.2,
+   "color": "#c79a2b",
+   "loves": [
+    "dish_pumpkin_pie",
+    "wood"
+   ],
+   "likes": [
+    "stone",
+    "clay",
+    "wood"
+   ],
+   "lines": [
+    "房子可以一路蓋到五樓！",
+    "擴建要錢，也要木材和石頭。",
+    "樓層越高，能養的動物越多。"
+   ]
+  },
+  {
+   "id": "chef",
+   "name": "味姐",
+   "role": "餐廳主廚",
+   "area": "city",
+   "x": 10,
+   "y": 13.8,
+   "color": "#e86a8a",
+   "loves": [
+    "truffle",
+    "dish_seafood_hotpot"
+   ],
+   "likes": [
+    "tomato",
+    "egg",
+    "cheese",
+    "koi"
+   ],
+   "lines": [
+    "家裡的廚房可以做料理，賣得比生食材好。",
+    "松露義大利麵是我的招牌。",
+    "新鮮的魚最好吃了。"
+   ]
+  },
+  {
+   "id": "granny",
+   "name": "花婆婆",
+   "role": "愛花的婆婆",
+   "area": "city",
+   "x": 14.5,
+   "y": 14.6,
+   "color": "#c88ad0",
+   "loves": [
+    "magicmum",
+    "dish_carrot_cake"
+   ],
+   "likes": [
+    "tulip",
+    "sunflower",
+    "wild_flower",
+    "honey"
+   ],
+   "lines": [
+    "年輕人，要記得休息啊。",
+    "我年輕的時候種出過遮天的大南瓜呢。",
+    "花開得好，心情就好。"
+   ]
+  },
+  {
+   "id": "kid",
+   "name": "豆豆",
+   "role": "愛冒險的小孩",
+   "area": "city",
+   "x": 19,
+   "y": 10.2,
+   "color": "#ffb52a",
+   "loves": [
+    "dish_rainbow_parfait",
+    "four_leaf_clover"
+   ],
+   "likes": [
+    "strawberry",
+    "wildberry",
+    "seashell",
+    "starfish"
+   ],
+   "lines": [
+    "我以後也要當農夫！",
+    "山上有松鼠，牠會撿亮亮的東西。",
+    "你看過雲朵綿羊嗎？會飄耶！"
+   ]
+  },
+  {
+   "id": "vet",
+   "name": "安安",
+   "role": "獸醫",
+   "area": "city",
+   "x": 28,
+   "y": 13.8,
+   "color": "#5ac8c8",
+   "loves": [
+    "alpaca_fleece",
+    "dish_pudding"
+   ],
+   "likes": [
+    "herb",
+    "egg",
+    "milk"
+   ],
+   "lines": [
+    "動物不餵會掉愛心，要注意喔。",
+    "野生動物帶回來也要好好照顧。",
+    "小熊貓真的太可愛了。"
+   ]
+  },
+  {
+   "id": "fisher",
+   "name": "海伯",
+   "role": "老漁夫",
+   "area": "beach",
+   "x": 27,
+   "y": 11.4,
+   "color": "#2f7fd0",
+   "loves": [
+    "marlin",
+    "dish_sashimi"
+   ],
+   "likes": [
+    "seabream",
+    "tuna",
+    "seaweed",
+    "driftwood"
+   ],
+   "lines": [
+    "拋竿力道越準，釣到的魚越大。",
+    "浮標一沉就要馬上收線。",
+    "張力太高線會斷，放一下再收。"
+   ]
+  },
+  {
+   "id": "diver",
+   "name": "小藍",
+   "role": "潛水教練",
+   "area": "beach",
+   "x": 13,
+   "y": 9.4,
+   "color": "#3ab6c9",
+   "loves": [
+    "giantclam",
+    "coral"
+   ],
+   "likes": [
+    "scallop",
+    "abalone",
+    "starfish",
+    "seashell"
+   ],
+   "lines": [
+    "注意氧氣，快沒了就要上來。",
+    "河豚會刺人，離遠一點。",
+    "海底的貝殼可以放進你家的貝池。"
+   ]
+  },
+  {
+   "id": "artist",
+   "name": "墨墨",
+   "role": "畫家",
+   "area": "beach",
+   "x": 22,
+   "y": 8.2,
+   "color": "#d05a5a",
+   "loves": [
+    "rainbowstar",
+    "amber"
+   ],
+   "likes": [
+    "coral",
+    "wild_flower",
+    "crystal",
+    "grape"
+   ],
+   "lines": [
+    "這片海每天顏色都不一樣。",
+    "巨大的東西最有藝術感了！",
+    "下雪的時候我想畫你的農場。"
+   ]
+  },
+  {
+   "id": "hermit",
+   "name": "阿岳",
+   "role": "山中獵人",
+   "area": "mountain",
+   "x": 20,
+   "y": 20.4,
+   "color": "#5e8f4e",
+   "loves": [
+    "antler",
+    "dish_mushroom_risotto"
+   ],
+   "likes": [
+    "nuts",
+    "chestnut",
+    "herb",
+    "shiitake"
+   ],
+   "lines": [
+    "誘餌籠比捕獸網好用多了。",
+    "麻醉果實幾乎不會失手。",
+    "山裡的東西，拿多少用多少。"
+   ]
+  },
+  {
+   "id": "baker",
+   "name": "麥麥",
+   "role": "麵包師",
+   "area": "city",
+   "x": 11,
+   "y": 18.6,
+   "color": "#e0a860",
+   "loves": [
+    "flour",
+    "dish_cherry_cake"
+   ],
+   "likes": [
+    "wheat",
+    "egg",
+    "butter",
+    "honey"
+   ],
+   "lines": [
+    "麵粉是用小麥在加工機磨出來的喔。",
+    "剛出爐的麵包最香了！",
+    "有奶油嗎？我想做可頌。"
+   ]
+  },
+  {
+   "id": "librarian",
+   "name": "書書",
+   "role": "圖書館員",
+   "area": "city",
+   "x": 16,
+   "y": 20.6,
+   "color": "#7a6ab0",
+   "loves": [
+    "black_tea",
+    "lavender"
+   ],
+   "likes": [
+    "coffee",
+    "wild_flower",
+    "amber"
+   ],
+   "lines": [
+    "圖鑑收集得怎麼樣了？",
+    "古書說山上曾經有比房子還大的蘑菇。",
+    "泡一壺紅茶，讀一下午書，最幸福了。"
+   ]
+  },
+  {
+   "id": "postman",
+   "name": "阿信",
+   "role": "郵差",
+   "area": "city",
+   "x": 17,
+   "y": 6.4,
+   "color": "#3a8ad0",
+   "loves": [
+    "dish_lemonade",
+    "roast_coffee"
+   ],
+   "likes": [
+    "peach",
+    "orange",
+    "wildberry"
+   ],
+   "lines": [
+    "跟大家感情好，就會收到他們寄的禮物。",
+    "今天也有好多信要送！",
+    "跑了一整天，好想喝檸檬汁。"
+   ]
+  },
+  {
+   "id": "musician",
+   "name": "小弦",
+   "role": "街頭音樂家",
+   "area": "city",
+   "x": 15,
+   "y": 16.4,
+   "color": "#d07a3a",
+   "loves": [
+    "wine",
+    "dish_peach_tart"
+   ],
+   "likes": [
+    "grape",
+    "cherry",
+    "lotus"
+   ],
+   "lines": [
+    "每一季的風聲都不一樣，你聽。",
+    "節慶那天我會在廣場表演。",
+    "好的葡萄酒要放三天才夠味。"
+   ]
+  },
+  {
+   "id": "tailor",
+   "name": "絲絲",
+   "role": "裁縫師",
+   "area": "city",
+   "x": 26,
+   "y": 14.4,
+   "color": "#e06aa0",
+   "loves": [
+    "cloud_wool",
+    "yarn"
+   ],
+   "likes": [
+    "wool",
+    "alpaca_fleece",
+    "lavender"
+   ],
+   "lines": [
+    "雲朵羊毛織出來的衣服輕得像沒穿。",
+    "毛線是羊毛在加工機做的。",
+    "你的草帽很好看喔。"
+   ]
+  },
+  {
+   "id": "twin",
+   "name": "妞妞",
+   "role": "豆豆的妹妹",
+   "area": "city",
+   "x": 21,
+   "y": 12.4,
+   "color": "#ff8ab0",
+   "loves": [
+    "goldfish",
+    "dish_cherry_cake"
+   ],
+   "likes": [
+    "cherry",
+    "strawberry",
+    "seashell",
+    "jellyfish"
+   ],
+   "lines": [
+    "哥哥說山上有會飄的羊，真的嗎？",
+    "我想養金魚！",
+    "櫻桃樹春天會結果喔。"
+   ]
+  },
+  {
+   "id": "miner",
+   "name": "礦哥",
+   "role": "礦工",
+   "area": "mountain",
+   "x": 14,
+   "y": 8.4,
+   "color": "#8a7a6a",
+   "loves": [
+    "gold_ore",
+    "dish_fried_rice"
+   ],
+   "likes": [
+    "coal",
+    "copper_ore",
+    "iron_ore",
+    "beer"
+   ],
+   "lines": [
+    "礦脈每天都會重新長出來，別客氣。",
+    "鐵叔那邊可以用礦石升級工具。",
+    "挖到水晶那天，我請你喝啤酒。"
+   ]
+  },
+  {
+   "id": "carpenter",
+   "name": "木木",
+   "role": "木匠",
+   "area": "mountain",
+   "x": 8,
+   "y": 12.4,
+   "color": "#b0763a",
+   "loves": [
+    "wood",
+    "dish_peanut_toast"
+   ],
+   "likes": [
+    "pinecone",
+    "chestnut",
+    "driftwood"
+   ],
+   "lines": [
+    "樹樁每天都會長回來。",
+    "家具櫃滿了就把房子蓋高一點。",
+    "好木頭敲起來聲音不一樣。"
+   ]
+  },
+  {
+   "id": "botanist",
+   "name": "葉博士",
+   "role": "植物學家",
+   "area": "mountain",
+   "x": 28,
+   "y": 14.4,
+   "color": "#4aa06a",
+   "loves": [
+    "ginseng",
+    "snow_lotus"
+   ],
+   "likes": [
+    "herb",
+    "bamboo_shoot",
+    "four_leaf_clover",
+    "lotus"
+   ],
+   "lines": [
+    "同一種作物連成九格，才有巨大化的潛力。",
+    "果樹種下去六天就長大，每一季結不同的果。",
+    "雪蓮只有冬天的山上才有。"
+   ]
+  },
+  {
+   "id": "beekeeper",
+   "name": "蜜蜜",
+   "role": "養蜂人",
+   "area": "mountain",
+   "x": 6,
+   "y": 8.4,
+   "color": "#e8b020",
+   "loves": [
+    "honey",
+    "sunflower"
+   ],
+   "likes": [
+    "wild_flower",
+    "lavender",
+    "tulip"
+   ],
+   "lines": [
+    "蜂蜜在山上春夏才採得到。",
+    "薰衣草蜜是極品。",
+    "花婆婆都跟我買蜂蜜。"
+   ]
+  },
+  {
+   "id": "surfer",
+   "name": "浪浪",
+   "role": "衝浪手",
+   "area": "beach",
+   "x": 20,
+   "y": 13.4,
+   "color": "#20b0c0",
+   "loves": [
+    "flyingfish",
+    "dish_octopus_balls"
+   ],
+   "likes": [
+    "pineapple",
+    "watermelon",
+    "starfish",
+    "squid"
+   ],
+   "lines": [
+    "夏天的浪最棒了！",
+    "潛水看到鬼蝠魟會幸運一整年。",
+    "章魚燒超好吃的啦。"
+   ]
+  },
+  {
+   "id": "captain",
+   "name": "船長",
+   "role": "退休老船長",
+   "area": "beach",
+   "x": 32,
+   "y": 12.4,
+   "color": "#2a4a8a",
+   "loves": [
+    "swordfish",
+    "smoked_fish"
+   ],
+   "likes": [
+    "shark",
+    "tuna",
+    "conch",
+    "beer"
+   ],
+   "lines": [
+    "我年輕時釣過比船還大的翻車魚。",
+    "山泉那邊可以釣淡水魚，試試看。",
+    "燻魚配啤酒，人生一大樂事。"
+   ]
+  },
+  {
+   "id": "banker",
+   "name": "錢先生",
+   "role": "銀行行員",
+   "area": "bank_in",
+   "x": 5,
+   "y": 3.2,
+   "color": "#8a6a4a",
+   "loves": [
+    "gold_nugget",
+    "aged_wine"
+   ],
+   "likes": [
+    "gold_ore",
+    "roast_coffee"
+   ],
+   "lines": [
+    "錢放在銀行，每天都會多一點點。",
+    "存得越多利息越多，不過一天最多就那麼多。",
+    "聽說山洞深處有金礦，還有紅寶石。"
+   ]
+  },
+  {
+   "id": "curator",
+   "name": "古奶奶",
+   "role": "博物館館長",
+   "area": "museum_in",
+   "x": 11,
+   "y": 6.8,
+   "color": "#8a6a4a",
+   "loves": [
+    "fossil",
+    "ruby"
+   ],
+   "likes": [
+    "amber",
+    "old_coin",
+    "crystal"
+   ],
+   "lines": [
+    "把沒看過的寶物捐給博物館，我會好好謝謝你。",
+    "下水道和小島的沙子裡，埋著不少古錢幣。",
+    "展示櫃擺滿的那一天，我有大禮要送你。"
+   ]
+  },
+  {
+   "id": "waiter",
+   "name": "小方",
+   "role": "服務生",
+   "area": "restaurant_in",
+   "x": 10,
+   "y": 3,
+   "color": "#8a6a4a",
+   "loves": [
+    "dish_tea_set",
+    "aged_cheese"
+   ],
+   "likes": [
+    "milk",
+    "egg",
+    "cheese"
+   ],
+   "lines": [
+    "今天的訂單寫在櫃台，送來的食材我們出兩倍價。",
+    "主廚最喜歡新鮮的大魚。",
+    "客人都說這裡的菜是用巨型蔬菜做的。"
+   ]
+  },
+  {
+   "id": "clerk",
+   "name": "美玲",
+   "role": "百貨店員",
+   "area": "mall_in",
+   "x": 9,
+   "y": 4,
+   "color": "#8a6a4a",
+   "loves": [
+    "plush",
+    "pearl_gem",
+    "plush_bear",
+    "plush_cat",
+    "plush_dino",
+    "plush_penguin",
+    "plush_panda",
+    "plush_unicorn"
+   ],
+   "likes": [
+    "wild_flower",
+    "candy_apple"
+   ],
+   "lines": [
+    "歡迎光臨！三個櫃位賣的東西都不一樣喔。",
+    "戶外用品櫃有淘金盤，溪邊用得到。",
+    "禮品櫃的東西送人很體面。"
+   ]
+  },
+  {
+   "id": "barista",
+   "name": "阿豆",
+   "role": "咖啡師",
+   "area": "cafe_in",
+   "x": 6,
+   "y": 3.2,
+   "color": "#8a6a4a",
+   "loves": [
+    "roast_coffee",
+    "chocolate"
+   ],
+   "likes": [
+    "milk",
+    "black_tea"
+   ],
+   "lines": [
+    "來一杯嗎？喝了今天運氣會變好。",
+    "咖啡豆是島上種的，坐船就到了。",
+    "下雨天來咖啡廳最舒服。"
+   ]
+  },
+  {
+   "id": "bellhop",
+   "name": "小鈴",
+   "role": "飯店門僮",
+   "area": "hotel_in",
+   "x": 9.5,
+   "y": 3.4,
+   "color": "#8a6a4a",
+   "loves": [
+    "mooncake",
+    "aged_wine"
+   ],
+   "likes": [
+    "cherry",
+    "peach"
+   ],
+   "lines": [
+    "歡迎光臨大飯店！住一晚隔天精神特別好。",
+    "不想趕回家的話，可以在這裡過夜。",
+    "頂樓看得到整座城市的夜景。"
+   ]
+  },
+  {
+   "id": "gamer",
+   "name": "星兒",
+   "role": "遊樂場老闆",
+   "area": "arcade_in",
+   "x": 12,
+   "y": 5,
+   "color": "#8a6a4a",
+   "loves": [
+    "star_fragment",
+    "plush",
+    "plush_bear",
+    "plush_cat",
+    "plush_dino",
+    "plush_penguin",
+    "plush_panda",
+    "plush_unicorn"
+   ],
+   "likes": [
+    "firefly_jar",
+    "chocolate"
+   ],
+   "lines": [
+    "打地鼠三十秒，打越多代幣越多！",
+    "夾娃娃要看準時機，綠色的時候按下去。",
+    "代幣可以在櫃台換獎品。"
+   ]
+  },
+  {
+   "id": "petkeeper",
+   "name": "毛毛姊",
+   "role": "寵物店長",
+   "area": "petshop_in",
+   "x": 5.5,
+   "y": 3.2,
+   "color": "#8a6a4a",
+   "loves": [
+    "alpaca_fleece",
+    "golden_egg"
+   ],
+   "likes": [
+    "feather",
+    "wool",
+    "rabbit_fur"
+   ],
+   "lines": [
+    "把動物帶來美容，牠們會更喜歡你。",
+    "我這裡賣一些外面買不到的動物。",
+    "野生動物要用捕獸網，別嚇到牠們。"
+   ]
+  },
+  {
+   "id": "ranger",
+   "name": "大樹叔",
+   "role": "森林巡守員",
+   "area": "mountain",
+   "x": 11,
+   "y": 19.5,
+   "color": "#8a6a4a",
+   "loves": [
+    "honey",
+    "truffle_oil"
+   ],
+   "likes": [
+    "wildberry",
+    "chestnut",
+    "herb"
+   ],
+   "lines": [
+    "森林北邊有一條溪，溪裡淘得到金砂。",
+    "神木每天會掉下一點禮物，記得去抱抱它。",
+    "黑熊和山豬只是嘴饞，帶捕獸網就不怕。"
+   ]
+  },
+  {
+   "id": "plumber",
+   "name": "阿管",
+   "role": "下水道工程師",
+   "area": "sewer",
+   "x": 5,
+   "y": 3.5,
+   "color": "#8a6a4a",
+   "loves": [
+    "iron_ore",
+    "beer"
+   ],
+   "likes": [
+    "copper_ore",
+    "coal"
+   ],
+   "lines": [
+    "下面三個水閥都鏽住了，修好的話整個農場的水壓就回來了。",
+    "排水口那邊有東西在游，白白的。",
+    "垃圾堆裡常常有以前的人掉的古錢。"
+   ]
+  },
+  {
+   "id": "fairy_lili",
+   "name": "莉莉",
+   "role": "花妖精",
+   "area": "fairy1_in",
+   "x": 6,
+   "y": 3.4,
+   "color": "#8a6a4a",
+   "loves": [
+    "honey",
+    "snow_lotus"
+   ],
+   "likes": [
+    "wild_flower",
+    "wildberry",
+    "cloudberry"
+   ],
+   "lines": [
+    "你是從上面掉下來的人類？好久沒有客人了！",
+    "恐龍很怕生，灑一點妖精粉在牠身上，牠就會安靜下來。",
+    "長老的書架後面有東西……我只能說到這裡。"
+   ],
+   "far": true
+  },
+  {
+   "id": "fairy_elder",
+   "name": "橡果長老",
+   "role": "妖精長老",
+   "area": "fairy2_in",
+   "x": 7,
+   "y": 3.6,
+   "color": "#8a6a4a",
+   "loves": [
+    "amber",
+    "star_fragment"
+   ],
+   "likes": [
+    "pinecone",
+    "chestnut",
+    "glowshroom",
+    "honey"
+   ],
+   "lines": [
+    "這座山谷比你們的城市還老一千倍。",
+    "書架上有三本會發光的書。帶三份妖精粉來，我就告訴你它們的秘密。",
+    "密道的另一頭很冷，記得多穿一件。"
+   ],
+   "far": true
+  },
+  {
+   "id": "fairy_smith",
+   "name": "叮叮",
+   "role": "妖精工匠",
+   "area": "fairy3_in",
+   "x": 8,
+   "y": 3.6,
+   "color": "#8a6a4a",
+   "loves": [
+    "ruby",
+    "emerald"
+   ],
+   "likes": [
+    "crystal",
+    "silver_ore",
+    "giant_leaf"
+   ],
+   "lines": [
+    "大釜什麼都煮得出來，只要材料對。",
+    "生長藥水倒在田裡，作物一口氣長兩天！",
+    "暴龍？牠只是肚子餓。用沉睡果實，再灑妖精粉，慢慢來。"
+   ],
+   "far": true
+  },
+  {
+   "id": "santa",
+   "name": "聖誕老人",
+   "role": "聖誕村村長",
+   "area": "finland",
+   "x": 29.5,
+   "y": 19.5,
+   "color": "#8a6a4a",
+   "loves": [
+    "dish_tea_set",
+    "gingerbread",
+    "hot_cocoa"
+   ],
+   "likes": [
+    "milk",
+    "elf_cookie",
+    "toy_wood",
+    "toy_doll"
+   ],
+   "lines": [
+    "呵呵呵！今年有乖乖種田嗎？",
+    "把玩具交到郵局，我會記在乖寶寶名單上。名單上分數越高，禮物越好。",
+    "馴鹿最愛吃雲莓。你試過了嗎？"
+   ],
+   "far": true,
+   "season": "winter"
+  },
+  {
+   "id": "mrs_claus",
+   "name": "聖誕奶奶",
+   "role": "餅乾達人",
+   "area": "santa_in",
+   "x": 4,
+   "y": 3.6,
+   "color": "#8a6a4a",
+   "loves": [
+    "milk",
+    "butter"
+   ],
+   "likes": [
+    "flour",
+    "egg",
+    "honey",
+    "cloudberry"
+   ],
+   "lines": [
+    "他呀，冬天以外都在世界各地準備禮物，冬天才回來。",
+    "桌上的餅乾每天可以拿一塊，別客氣。",
+    "小精靈最喜歡我烤的餅乾了。"
+   ],
+   "far": true
+  },
+  {
+   "id": "elf_foreman",
+   "name": "皮皮",
+   "role": "小精靈領班",
+   "area": "toy_in",
+   "x": 14.5,
+   "y": 5.5,
+   "color": "#8a6a4a",
+   "loves": [
+    "elf_cookie",
+    "chocolate"
+   ],
+   "likes": [
+    "hot_cocoa",
+    "gingerbread",
+    "wood"
+   ],
+   "lines": [
+    "想請小精靈去你農場幫忙？牠們很怕生，要有耐心。",
+    "捕到的小精靈會變成你的管家，在家園的小屋裡可以分配工作。",
+    "工作台借你用，做好的玩具交到郵局去。"
+   ],
+   "far": true
+  },
+  {
+   "id": "candy_keeper",
+   "name": "糖糖",
+   "role": "糖果屋老闆",
+   "area": "candy_in",
+   "x": 6,
+   "y": 3.2,
+   "color": "#8a6a4a",
+   "loves": [
+    "honey",
+    "chocolate"
+   ],
+   "likes": [
+    "candy_apple",
+    "cherry",
+    "cloudberry"
+   ],
+   "lines": [
+    "拐杖糖種子只有這裡買得到，冬天才種得活。",
+    "來杯熱可可吧，外面很冷。",
+    "薑餅人是聖誕老人的最愛。"
+   ],
+   "far": true
+  },
+  {
+   "id": "post_elf",
+   "name": "郵差嘟嘟",
+   "role": "郵局小精靈",
+   "area": "post_in",
+   "x": 8,
+   "y": 3.4,
+   "color": "#8a6a4a",
+   "loves": [
+    "toy_doll",
+    "snow_globe"
+   ],
+   "likes": [
+    "toy_wood",
+    "elf_cookie"
+   ],
+   "lines": [
+    "全世界小朋友的信都寄到這裡。",
+    "你也可以寫信告訴聖誕老人想要哪一種禮物。",
+    "送玩具來，乖寶寶分數加很多喔！"
+   ],
+   "far": true
+  },
+  {
+   "id": "sauna_grandpa",
+   "name": "烏科爺爺",
+   "role": "桑拿管理員",
+   "area": "sauna_in",
+   "x": 8,
+   "y": 4.5,
+   "color": "#8a6a4a",
+   "loves": [
+    "aged_wine",
+    "arctic_char"
+   ],
+   "likes": [
+    "wood",
+    "beer",
+    "reindeer_milk"
+   ],
+   "lines": [
+    "蒸一蒸，什麼煩惱都沒了。",
+    "冰釣洞釣得到北極紅點鮭，烤起來最香。",
+    "河邊的木筏可以一路漂回你們那邊的溪，不過回不來。"
+   ],
+   "far": true
+  }
+ ]
+}

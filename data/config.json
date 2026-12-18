@@ -1,0 +1,847 @@
+{
+ "time": {
+  "realSecondsPerGameMinute": 0.8,
+  "dayStartMinute": 360,
+  "forceSleepMinute": 1560,
+  "debugFastMultiplier": 30,
+  "phases": [
+   {
+    "from": 300,
+    "name": "清晨"
+   },
+   {
+    "from": 480,
+    "name": "白天"
+   },
+   {
+    "from": 1050,
+    "name": "黃昏"
+   },
+   {
+    "from": 1230,
+    "name": "夜晚"
+   }
+  ],
+  "tint": [
+   {
+    "minute": 300,
+    "color": "#0a1440",
+    "alpha": 0.5
+   },
+   {
+    "minute": 360,
+    "color": "#ff9a5c",
+    "alpha": 0.22
+   },
+   {
+    "minute": 480,
+    "color": "#ffffff",
+    "alpha": 0
+   },
+   {
+    "minute": 1050,
+    "color": "#ffffff",
+    "alpha": 0
+   },
+   {
+    "minute": 1170,
+    "color": "#ff7a3c",
+    "alpha": 0.26
+   },
+   {
+    "minute": 1320,
+    "color": "#0a1440",
+    "alpha": 0.5
+   },
+   {
+    "minute": 1560,
+    "color": "#0a1440",
+    "alpha": 0.56
+   }
+  ]
+ },
+ "player": {
+  "walkSpeedTilesPerSecond": 5.5,
+  "radius": 0.3,
+  "interactRange": 0.9,
+  "name": "農夫"
+ },
+ "startAreaId": "home",
+ "homeAreaId": "home",
+ "calendar": {
+  "seasonLengthDays": 14,
+  "seasons": [
+   {
+    "id": "spring",
+    "name": "春"
+   },
+   {
+    "id": "summer",
+    "name": "夏"
+   },
+   {
+    "id": "autumn",
+    "name": "秋"
+   },
+   {
+    "id": "winter",
+    "name": "冬"
+   }
+  ]
+ },
+ "mushroomHouse": {
+  "slots": 12,
+  "perFloor": 6
+ },
+ "fieldAreaId": "homestead",
+ "pondStarter": {
+  "fish": [
+   "carp",
+   "carp",
+   "koi",
+   "koi",
+   "crucian",
+   "bass",
+   "trout",
+   "arowana"
+  ],
+  "shrimp": [
+   "grassshrimp",
+   "grassshrimp",
+   "whiteshrimp",
+   "whiteshrimp",
+   "sakurashrimp",
+   "hairycrab",
+   "lobster"
+  ],
+  "shell": [
+   "clam",
+   "clam",
+   "clam",
+   "scallop",
+   "oyster",
+   "pearl"
+  ]
+ },
+ "hotbar": {
+  "slots": 8,
+  "default": [
+   "hoe",
+   "seeds",
+   "water",
+   "sickle",
+   "hand",
+   "feed",
+   "axe",
+   "pickaxe"
+  ]
+ },
+ "economy": {
+  "startMoney": 500,
+  "starter": {
+   "items": {
+    "seed_turnip": 15,
+    "seed_potato": 5,
+    "spore_shiitake": 3,
+    "feed": 10
+   },
+   "tools": [
+    "hoe",
+    "seeds",
+    "water",
+    "sickle",
+    "hand",
+    "feed",
+    "shovel",
+    "nutrient",
+    "axe",
+    "pickaxe"
+   ]
+  }
+ },
+ "ponds": {
+  "capacity": 12,
+  "waterStart": 80,
+  "waterDecay": 8,
+  "cleanGain": 40,
+  "giantUpGood": 6,
+  "giantUp": 3,
+  "giantDown": 5,
+  "goodWater": 70,
+  "breedChance": 0.25,
+  "pearlDays": 3,
+  "boss": {
+   "fish": "koidragon",
+   "shrimp": "lobster",
+   "shell": "giantclam"
+  },
+  "bossProduct": {
+   "shell": "night_pearl"
+  },
+  "fry": {
+   "fish": [
+    "carp",
+    "koi",
+    "crucian",
+    "bass",
+    "catfish",
+    "trout",
+    "arowana",
+    "goldfish",
+    "tilapia",
+    "eel",
+    "sturgeon"
+   ],
+   "shrimp": [
+    "grassshrimp",
+    "whiteshrimp",
+    "sakurashrimp",
+    "hairycrab",
+    "kingcrab",
+    "crayfish",
+    "tigerprawn"
+   ],
+   "shell": [
+    "clam",
+    "scallop",
+    "oyster",
+    "abalone",
+    "pearl",
+    "mussel",
+    "conch"
+   ]
+  },
+  "fryPriceRatio": 0.6,
+  "tankPerFloor": 4,
+  "growPerDay": 0.05
+ },
+ "capture": {
+  "rates": {
+   "trap_net": 0.4,
+   "trap_cage": 0.7,
+   "sleep_fruit": 0.95
+  },
+  "spawnPerZone": 3
+ },
+ "weather": {
+  "rainChance": 0.22,
+  "snowChance": 0.55,
+  "types": {
+   "sunny": "☀️ 晴",
+   "rain": "🌧️ 雨",
+   "snow": "❄️ 雪",
+   "storm": "⛈️ 暴風雨"
+  },
+  "stormChance": 0.07,
+  "fogChance": 0.15,
+  "meteorChance": 0.3
+ },
+ "furniturePerFloor": 4,
+ "art": {
+  "tileScale": 0.5
+ },
+ "festival": {
+  "shipBonus": 1.5,
+  "gift": 500
+ },
+ "toolUpgrades": {
+  "tools": [
+   "hoe",
+   "water",
+   "sickle",
+   "axe",
+   "pickaxe",
+   "rod",
+   "net",
+   "divegear"
+  ],
+  "areas": [
+   [
+    1,
+    1
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    5,
+    5
+   ]
+  ],
+  "levels": [
+   {
+    "name": "銅",
+    "price": 2000,
+    "needs": {
+     "copper_ore": 5
+    }
+   },
+   {
+    "name": "鐵",
+    "price": 8000,
+    "needs": {
+     "iron_ore": 8
+    }
+   },
+   {
+    "name": "金",
+    "price": 25000,
+    "needs": {
+     "gold_ore": 8,
+     "crystal": 1
+    }
+   }
+  ],
+  "areaTools": [
+   "hoe",
+   "water",
+   "sickle"
+  ],
+  "perk": {
+   "axe": [
+    "一次砍 1 下",
+    "一次砍 2 下",
+    "一次砍 3 下、木材 +1",
+    "一刀砍倒、木材 +2"
+   ],
+   "pickaxe": [
+    "一次敲 1 下",
+    "一次敲 2 下",
+    "一次敲 3 下、礦石 +1",
+    "一擊敲碎、礦石 +2"
+   ],
+   "rod": [
+    "一般釣竿",
+    "收線安全區加寬、魚更大",
+    "安全區再加寬、稀有魚變多",
+    "大師釣竿：安全區最寬、常釣到寶物"
+   ],
+   "net": [
+    "成功率照道具",
+    "捕捉成功率 +10%",
+    "捕捉成功率 +20%",
+    "捕捉成功率 +30%"
+   ],
+   "divegear": [
+    "氧氣 100",
+    "氧氣 130",
+    "氧氣 160",
+    "氧氣 200"
+   ]
+  }
+ },
+ "merchant": {
+  "every": 7,
+  "seedCount": 6,
+  "seedMarkup": 2,
+  "rare": [
+   "four_leaf_clover",
+   "honey",
+   "crystal",
+   "amber",
+   "snow_lotus",
+   "coral",
+   "premium_feed",
+   "nutrient"
+  ],
+  "rareCount": 3,
+  "rareMarkup": 3
+ },
+ "sprinkler": {
+  "price": 25000,
+  "needs": {
+   "iron_ore": 10,
+   "copper_ore": 10
+  }
+ },
+ "luck": {
+  "names": [
+   "大凶",
+   "小凶",
+   "平",
+   "吉",
+   "大吉"
+  ],
+  "bonus": 0.2
+ },
+ "contest": {
+  "names": {
+   "crop": "巨型蔬果大賽",
+   "fish": "釣魚大賽",
+   "animal": "動物選美大賽",
+   "pond": "池王大賽"
+  },
+  "unit": {
+   "crop": "公斤",
+   "fish": "公分",
+   "animal": "分",
+   "pond": "公分"
+  },
+  "rivalBase": {
+   "crop": 60,
+   "fish": 55,
+   "animal": 60,
+   "pond": 40
+  },
+  "rivalPerYear": 0.35,
+  "rewards": [
+   {
+    "money": 5000,
+    "item": "trophy_gold"
+   },
+   {
+    "money": 2500,
+    "item": "trophy_silver"
+   },
+   {
+    "money": 1200,
+    "item": "trophy_bronze"
+   },
+   {
+    "money": 300,
+    "item": "ribbon"
+   }
+  ]
+ },
+ "animalGrow": {
+  "perDay": 0.04,
+  "premium": 2
+ },
+ "aging": {
+  "base": 4,
+  "recipes": [
+   {
+    "in": "wine",
+    "n": 1,
+    "out": "aged_wine",
+    "days": 6
+   },
+   {
+    "in": "cheese",
+    "n": 1,
+    "out": "aged_cheese",
+    "days": 4
+   },
+   {
+    "in": "cherry",
+    "n": 5,
+    "out": "wine",
+    "days": 3
+   },
+   {
+    "in": "peach",
+    "n": 5,
+    "out": "wine",
+    "days": 3
+   },
+   {
+    "in": "pear",
+    "n": 5,
+    "out": "wine",
+    "days": 3
+   },
+   {
+    "in": "mango",
+    "n": 4,
+    "out": "wine",
+    "days": 2
+   },
+   {
+    "in": "wildberry",
+    "n": 8,
+    "out": "wine",
+    "days": 3
+   },
+   {
+    "in": "milk",
+    "n": 3,
+    "out": "cheese",
+    "days": 2
+   }
+  ]
+ },
+ "bank": {
+  "rate": 0.01,
+  "maxPerDay": 3000
+ },
+ "museum": {
+  "items": [
+   "fossil",
+   "amber",
+   "crystal",
+   "ruby",
+   "emerald",
+   "gold_nugget",
+   "old_coin",
+   "star_fragment",
+   "pearl_gem",
+   "night_pearl",
+   "treasure_map",
+   "message_bottle",
+   "snow_lotus",
+   "four_leaf_clover",
+   "coral",
+   "starfish",
+   "golden_egg",
+   "firefly_jar",
+   "dino_egg",
+   "ammonite",
+   "raptor_claw",
+   "dino_horn",
+   "fairy_dust",
+   "ice_crystal"
+  ],
+  "rewards": [
+   {
+    "n": 3,
+    "money": 3000,
+    "item": "charm"
+   },
+   {
+    "n": 6,
+    "money": 8000,
+    "item": "treasure_map"
+   },
+   {
+    "n": 10,
+    "money": 20000,
+    "item": "ruby"
+   },
+   {
+    "n": 14,
+    "money": 40000,
+    "item": "trophy_gold"
+   },
+   {
+    "n": 18,
+    "money": 100000,
+    "item": "golden_egg"
+   },
+   {
+    "n": 21,
+    "money": 150000,
+    "item": "growth_potion"
+   },
+   {
+    "n": 24,
+    "money": 300000,
+    "item": "golden_bell"
+   }
+  ]
+ },
+ "orders": {
+  "perDay": 3,
+  "payMul": 2.2
+ },
+ "places": {
+  "coffee": 250,
+  "vend": 120,
+  "mill": [
+   {
+    "in": "wheat",
+    "n": 3,
+    "out": "flour"
+   },
+   {
+    "in": "rice",
+    "n": 3,
+    "out": "rice_bag"
+   },
+   {
+    "in": "cocoa",
+    "n": 3,
+    "out": "chocolate"
+   },
+   {
+    "in": "coffee",
+    "n": 3,
+    "out": "roast_coffee"
+   }
+  ],
+  "hotel": 800,
+  "wish": 1000,
+  "groom": 2000,
+  "bus": 300,
+  "boatRepair": {
+   "money": 3000,
+   "needs": {
+    "wood": 20
+   }
+  },
+  "boatMinutes": 60,
+  "valveNeeds": [
+   {},
+   {
+    "copper_ore": 5
+   },
+   {
+    "iron_ore": 5
+   }
+  ],
+  "safeCoins": 10,
+  "whackCost": 1,
+  "clawCost": 2,
+  "whackSeconds": 30,
+  "whackPay": 20,
+  "clawTries": 3,
+  "starSeconds": 30,
+  "sauna": 600,
+  "buffet": 500,
+  "secretDust": 3,
+  "brew": [
+   {
+    "out": "growth_potion",
+    "n": 1,
+    "needs": {
+     "fairy_dust": 2,
+     "glowshroom": 3
+    }
+   },
+   {
+    "out": "growth_powder",
+    "n": 2,
+    "needs": {
+     "fairy_dust": 1,
+     "giant_leaf": 4
+    }
+   },
+   {
+    "out": "fairy_dust",
+    "n": 3,
+    "needs": {
+     "star_fragment": 1
+    }
+   },
+   {
+    "out": "sleep_fruit",
+    "n": 2,
+    "needs": {
+     "glowshroom": 2,
+     "cloudberry": 2
+    }
+   }
+  ],
+  "toys": [
+   {
+    "out": "toy_wood",
+    "n": 1,
+    "needs": {
+     "wood": 6
+    }
+   },
+   {
+    "out": "toy_doll",
+    "n": 1,
+    "needs": {
+     "wool": 1,
+     "snow_fur": 1
+    }
+   },
+   {
+    "out": "snow_globe",
+    "n": 1,
+    "needs": {
+     "ice_crystal": 2,
+     "crystal": 1
+    }
+   }
+  ],
+  "prizes": [
+   {
+    "item": "charm",
+    "tokens": 8
+   },
+   {
+    "item": "plush_bear",
+    "tokens": 12
+   },
+   {
+    "item": "plush_dino",
+    "tokens": 15
+   },
+   {
+    "item": "fairy_dust",
+    "tokens": 25
+   },
+   {
+    "item": "star_fragment",
+    "tokens": 30
+   },
+   {
+    "item": "treasure_map",
+    "tokens": 40
+   }
+  ]
+ },
+ "dino": {
+  "capacity": 10
+ },
+ "elves": {
+  "max": 5,
+  "levelDays": 4,
+  "maxLevel": 3,
+  "cookieBonus": 2,
+  "names": [
+   "叮噹",
+   "豆豆",
+   "咪嚕",
+   "皮可",
+   "栗子",
+   "嘟比",
+   "米米",
+   "可可",
+   "波波",
+   "芬芬",
+   "諾諾",
+   "奇奇"
+  ],
+  "jobs": [
+   {
+    "id": "water",
+    "name": "澆水",
+    "icon": "tools/water",
+    "desc": "每天早上幫田裡澆水",
+    "per": 40
+   },
+   {
+    "id": "harvest",
+    "name": "收成補種",
+    "icon": "tools/sickle",
+    "desc": "收成熟的作物，有種子就補種回去",
+    "per": 24
+   },
+   {
+    "id": "animals",
+    "name": "照顧動物",
+    "icon": "tools/feed",
+    "desc": "餵食（用你的飼料）、刷毛、收副產品",
+    "per": 6
+   },
+   {
+    "id": "mush",
+    "name": "顧蘑菇房",
+    "icon": "props/mushlog",
+    "desc": "採熟的菇，有菌種就補種",
+    "per": 8
+   },
+   {
+    "id": "pond",
+    "name": "顧池子",
+    "icon": "tools/rod",
+    "desc": "餵魚（用你的飼料）、清池水",
+    "per": 1
+   },
+   {
+    "id": "forage",
+    "name": "外出採集",
+    "icon": "tools/hand",
+    "desc": "到森林和山谷撿東西回來",
+    "per": 2
+   },
+   {
+    "id": "ship",
+    "name": "整理出貨",
+    "icon": "props/shipbox",
+    "desc": "把背包裡的農作物和蘑菇搬進出貨箱",
+    "per": 30
+   }
+  ],
+  "forage": [
+   "wood",
+   "stone",
+   "herb",
+   "wildberry",
+   "chestnut",
+   "honey",
+   "giant_leaf",
+   "glowshroom",
+   "cloudberry",
+   "amber",
+   "ice_crystal"
+  ]
+ },
+ "santa": {
+  "toyNice": {
+   "toy_wood": 2,
+   "toy_doll": 4,
+   "snow_globe": 6
+  },
+  "tiers": [
+   0,
+   6,
+   16
+  ],
+  "pools": {
+   "seeds": [
+    [
+     "seed_candycane",
+     6
+    ],
+    [
+     "seed_dinomelon",
+     3
+    ],
+    [
+     "seed_goldapple",
+     3
+    ],
+    [
+     "seed_rainbowstar",
+     2
+    ]
+   ],
+   "grow": [
+    [
+     "growth_powder",
+     2
+    ],
+    [
+     "growth_potion",
+     1
+    ],
+    [
+     "nutrient",
+     10
+    ]
+   ],
+   "treasure": [
+    [
+     "snow_globe",
+     1
+    ],
+    [
+     "santa_hat",
+     1
+    ],
+    [
+     "ice_crystal",
+     3
+    ],
+    [
+     "star_fragment",
+     1
+    ],
+    [
+     "golden_bell",
+     1
+    ]
+   ]
+  },
+  "gift": [
+   "elf_cookie",
+   "hot_cocoa",
+   "gingerbread",
+   "cloudberry",
+   "ice_crystal",
+   "growth_powder",
+   "toy_wood",
+   "snow_globe",
+   "fairy_dust"
+  ]
+ }
+}

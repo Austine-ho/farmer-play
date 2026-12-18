@@ -1,0 +1,580 @@
+{
+ "items": [
+  {
+   "id": "carp",
+   "name": "鯉魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 120,
+   "color": "#8a8f6a",
+   "size": 1.1
+  },
+  {
+   "id": "koi",
+   "name": "錦鯉",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 300,
+   "color": "#ff7a3a",
+   "size": 1.1
+  },
+  {
+   "id": "crucian",
+   "name": "鯽魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 90,
+   "color": "#b0b6a0",
+   "size": 0.8
+  },
+  {
+   "id": "bass",
+   "name": "鱸魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 200,
+   "color": "#6f8a7a",
+   "size": 1.0
+  },
+  {
+   "id": "catfish",
+   "name": "鯰魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 180,
+   "color": "#5a5560",
+   "size": 1.2
+  },
+  {
+   "id": "trout",
+   "name": "虹鱒",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 260,
+   "color": "#e89aa8",
+   "size": 1.0
+  },
+  {
+   "id": "arowana",
+   "name": "金龍魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 1500,
+   "color": "#e8c23a",
+   "size": 1.4
+  },
+  {
+   "id": "koidragon",
+   "name": "變異錦鯉龍",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 9000,
+   "color": "#ff4fd0",
+   "size": 2.4
+  },
+  {
+   "id": "seabream",
+   "name": "鯛魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 220,
+   "color": "#f08a8a",
+   "size": 1.0
+  },
+  {
+   "id": "tuna",
+   "name": "鮪魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 900,
+   "color": "#3a5a8a",
+   "size": 1.8
+  },
+  {
+   "id": "salmon",
+   "name": "鮭魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 400,
+   "color": "#f0a08a",
+   "size": 1.3
+  },
+  {
+   "id": "puffer",
+   "name": "河豚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 500,
+   "color": "#e8d87a",
+   "size": 0.9
+  },
+  {
+   "id": "clownfish",
+   "name": "小丑魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 260,
+   "color": "#ff8a2a",
+   "size": 0.6
+  },
+  {
+   "id": "flounder",
+   "name": "比目魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 300,
+   "color": "#a89a7a",
+   "size": 1.0
+  },
+  {
+   "id": "marlin",
+   "name": "旗魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 1600,
+   "color": "#3a4fb0",
+   "size": 2.0
+  },
+  {
+   "id": "oarfish",
+   "name": "深海皇帶魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 12000,
+   "color": "#d8e0f0",
+   "size": 2.6
+  },
+  {
+   "id": "grassshrimp",
+   "name": "草蝦",
+   "category": "crustacean",
+   "water": "fresh",
+   "sellPrice": 80,
+   "color": "#7a9a8a",
+   "size": 0.6
+  },
+  {
+   "id": "whiteshrimp",
+   "name": "白蝦",
+   "category": "crustacean",
+   "water": "fresh",
+   "sellPrice": 70,
+   "color": "#e8e0d8",
+   "size": 0.6
+  },
+  {
+   "id": "sakurashrimp",
+   "name": "櫻花蝦",
+   "category": "crustacean",
+   "water": "sea",
+   "sellPrice": 150,
+   "color": "#ff9ab0",
+   "size": 0.45
+  },
+  {
+   "id": "hairycrab",
+   "name": "毛蟹",
+   "category": "crustacean",
+   "water": "sea",
+   "sellPrice": 600,
+   "color": "#a86a3a",
+   "size": 0.9
+  },
+  {
+   "id": "kingcrab",
+   "name": "帝王蟹",
+   "category": "crustacean",
+   "water": "sea",
+   "sellPrice": 1800,
+   "color": "#d0402a",
+   "size": 1.4
+  },
+  {
+   "id": "lobster",
+   "name": "霸王龍蝦",
+   "category": "crustacean",
+   "water": "sea",
+   "sellPrice": 2600,
+   "color": "#c8281c",
+   "size": 1.5
+  },
+  {
+   "id": "clam",
+   "name": "蛤蜊",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 50,
+   "color": "#d8c8a8",
+   "size": 0.5
+  },
+  {
+   "id": "scallop",
+   "name": "扇貝",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 200,
+   "color": "#f0b09a",
+   "size": 0.7
+  },
+  {
+   "id": "oyster",
+   "name": "牡蠣",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 160,
+   "color": "#9a9a9a",
+   "size": 0.7
+  },
+  {
+   "id": "abalone",
+   "name": "九孔鮑魚",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 700,
+   "color": "#6a8a80",
+   "size": 0.7
+  },
+  {
+   "id": "pearl",
+   "name": "珍珠貝",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 1200,
+   "color": "#e8e0f0",
+   "size": 0.8
+  },
+  {
+   "id": "giantclam",
+   "name": "七彩巨硨磲貝",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 8000,
+   "color": "#7ad0ff",
+   "size": 1.6
+  },
+  {
+   "id": "loach",
+   "name": "泥鰍",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 60,
+   "color": "#8a7a5a",
+   "size": 0.7
+  },
+  {
+   "id": "tilapia",
+   "name": "吳郭魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 90,
+   "color": "#8f9aa0",
+   "size": 1.0
+  },
+  {
+   "id": "goldfish",
+   "name": "金魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 150,
+   "color": "#ff8a2a",
+   "size": 0.8
+  },
+  {
+   "id": "ayu",
+   "name": "香魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 260,
+   "color": "#b8c88a",
+   "size": 0.9
+  },
+  {
+   "id": "eel",
+   "name": "鰻魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 380,
+   "color": "#5a5a6a",
+   "size": 1.3
+  },
+  {
+   "id": "pike",
+   "name": "狗魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 420,
+   "color": "#6a8a5a",
+   "size": 1.4
+  },
+  {
+   "id": "piranha",
+   "name": "食人魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 520,
+   "color": "#d04a3a",
+   "size": 0.9
+  },
+  {
+   "id": "sturgeon",
+   "name": "鱘魚",
+   "category": "fish",
+   "water": "fresh",
+   "sellPrice": 1500,
+   "color": "#6a7080",
+   "size": 1.7
+  },
+  {
+   "id": "sardine",
+   "name": "沙丁魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 50,
+   "color": "#9ab8d0",
+   "size": 0.7
+  },
+  {
+   "id": "mackerel",
+   "name": "鯖魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 110,
+   "color": "#4a8ab0",
+   "size": 1.0
+  },
+  {
+   "id": "jellyfish",
+   "name": "水母",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 180,
+   "color": "#d8a8f0",
+   "size": 1.0
+  },
+  {
+   "id": "flyingfish",
+   "name": "飛魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 200,
+   "color": "#5a9ad8",
+   "size": 1.0
+  },
+  {
+   "id": "squid",
+   "name": "魷魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 240,
+   "color": "#f0b8a8",
+   "size": 1.1
+  },
+  {
+   "id": "octopus",
+   "name": "章魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 420,
+   "color": "#e0603a",
+   "size": 1.2
+  },
+  {
+   "id": "seahorse",
+   "name": "海馬",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 600,
+   "color": "#ffc040",
+   "size": 0.8
+  },
+  {
+   "id": "anglerfish",
+   "name": "鮟鱇魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 900,
+   "color": "#5a4a6a",
+   "size": 1.3
+  },
+  {
+   "id": "swordfish",
+   "name": "劍旗魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 1800,
+   "color": "#3a5a9a",
+   "size": 1.8
+  },
+  {
+   "id": "manta",
+   "name": "鬼蝠魟",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 2200,
+   "color": "#3a4a6a",
+   "size": 1.9
+  },
+  {
+   "id": "shark",
+   "name": "鯊魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 2600,
+   "color": "#7a8a9a",
+   "size": 2.0
+  },
+  {
+   "id": "sunfish",
+   "name": "翻車魚",
+   "category": "fish",
+   "water": "sea",
+   "sellPrice": 3000,
+   "color": "#a8b0b8",
+   "size": 2.0
+  },
+  {
+   "id": "crayfish",
+   "name": "小龍蝦",
+   "category": "crustacean",
+   "water": "fresh",
+   "sellPrice": 130,
+   "color": "#c0402a",
+   "size": 0.8
+  },
+  {
+   "id": "hermitcrab",
+   "name": "寄居蟹",
+   "category": "crustacean",
+   "water": "sea",
+   "sellPrice": 150,
+   "color": "#e08a5a",
+   "size": 0.8
+  },
+  {
+   "id": "bluecrab",
+   "name": "藍蟹",
+   "category": "crustacean",
+   "water": "sea",
+   "sellPrice": 280,
+   "color": "#4a7ac0",
+   "size": 1.0
+  },
+  {
+   "id": "tigerprawn",
+   "name": "草蝦王",
+   "category": "crustacean",
+   "water": "sea",
+   "sellPrice": 300,
+   "color": "#d07a4a",
+   "size": 1.0
+  },
+  {
+   "id": "mantisshrimp",
+   "name": "彩虹螳螂蝦",
+   "category": "crustacean",
+   "water": "sea",
+   "sellPrice": 460,
+   "color": "#4ac0a0",
+   "size": 1.0
+  },
+  {
+   "id": "mussel",
+   "name": "淡菜",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 90,
+   "color": "#3a3a5a",
+   "size": 0.8
+  },
+  {
+   "id": "conch",
+   "name": "海螺",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 260,
+   "color": "#f0b890",
+   "size": 1.0
+  },
+  {
+   "id": "seaurchin",
+   "name": "海膽",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 520,
+   "color": "#5a3a7a",
+   "size": 0.9
+  },
+  {
+   "id": "geoduck",
+   "name": "象拔蚌",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 800,
+   "color": "#e0c8a0",
+   "size": 1.1
+  },
+  {
+   "id": "nautilus",
+   "name": "鸚鵡螺",
+   "category": "shell",
+   "water": "sea",
+   "sellPrice": 1400,
+   "color": "#f0e0c8",
+   "size": 1.1
+  },
+  {
+   "id": "cavefish",
+   "name": "盲眼洞穴魚",
+   "category": "fish",
+   "water": "cave",
+   "sellPrice": 1600,
+   "color": "#f0c8d0",
+   "size": 0.9
+  },
+  {
+   "id": "riverking",
+   "name": "溪流之王",
+   "category": "fish",
+   "water": "river",
+   "sellPrice": 4200,
+   "color": "#e0a03a",
+   "size": 2.6
+  },
+  {
+   "id": "sewergator",
+   "name": "下水道小白鱷",
+   "category": "fish",
+   "water": "sewer",
+   "sellPrice": 5000,
+   "color": "#f0f0f0",
+   "size": 2.0
+  },
+  {
+   "id": "coelacanth",
+   "name": "腔棘魚",
+   "category": "fish",
+   "water": "valley",
+   "sellPrice": 6500,
+   "color": "#4a6a9a",
+   "size": 2.4
+  },
+  {
+   "id": "ammonite",
+   "name": "菊石",
+   "category": "fish",
+   "water": "valley",
+   "sellPrice": 2800,
+   "color": "#c8a070",
+   "size": 1.0
+  },
+  {
+   "id": "arctic_char",
+   "name": "北極紅點鮭",
+   "category": "fish",
+   "water": "ice",
+   "sellPrice": 1400,
+   "color": "#e07a5a",
+   "size": 1.3
+  }
+ ]
+}

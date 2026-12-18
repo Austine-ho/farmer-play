@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "id": "sowing",
+   "name": "播種祭",
+   "season": "spring",
+   "day": 7,
+   "desc": "慶祝春耕開始",
+   "decor": "props/maypole",
+   "gift": {
+    "nutrient": 5
+   },
+   "extra": "全村一起祈求豐收。到城市廣場的舞台領春耕禮包。"
+  },
+  {
+   "id": "giantshow",
+   "name": "巨型蔬果大賽",
+   "season": "spring",
+   "day": 14,
+   "desc": "比誰種出的作物最巨大",
+   "decor": "props/maypole",
+   "contest": "crop",
+   "gift": {
+    "candy_apple": 2
+   }
+  },
+  {
+   "id": "fishing",
+   "name": "海灘釣魚大賽",
+   "season": "summer",
+   "day": 5,
+   "desc": "比誰釣到的魚最大",
+   "decor": "props/melon_pile",
+   "contest": "fish",
+   "gift": {
+    "bait": 10
+   },
+   "fireworks": true
+  },
+  {
+   "id": "melon",
+   "name": "西瓜節",
+   "season": "summer",
+   "day": 12,
+   "desc": "夏天就是要吃西瓜",
+   "decor": "props/melon_pile",
+   "contest": "crop",
+   "gift": {
+    "seed_watermelon": 3
+   },
+   "fireworks": true
+  },
+  {
+   "id": "mushroom",
+   "name": "蘑菇採集日",
+   "season": "autumn",
+   "day": 6,
+   "desc": "山區會冒出稀有蘑菇",
+   "decor": "props/pumpkin_pile",
+   "gift": {
+    "spore_lingzhi": 2
+   },
+   "extra": "今天山區的晨露菇特別多。"
+  },
+  {
+   "id": "harvest",
+   "name": "豐收祭",
+   "season": "autumn",
+   "day": 13,
+   "desc": "展示一整年的收成",
+   "decor": "props/pumpkin_pile",
+   "contest": "animal",
+   "gift": {
+    "premium_feed": 5
+   },
+   "fireworks": true
+  },
+  {
+   "id": "snow",
+   "name": "雪花祭",
+   "season": "winter",
+   "day": 7,
+   "desc": "冰雪花盛開的日子",
+   "decor": "props/ice_sculpture",
+   "contest": "pond",
+   "gift": {
+    "mooncake": 2
+   }
+  },
+  {
+   "id": "newyear",
+   "name": "跨年祭",
+   "season": "winter",
+   "day": 14,
+   "desc": "一年的最後一天",
+   "decor": "props/ice_sculpture",
+   "gift": {
+    "star_fragment": 1
+   },
+   "fireworks": true,
+   "extra": "晚上八點起有跨年煙火。"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "items": [
+  {
+   "id": "home",
+   "name": "我的家",
+   "floorPrices": [
+    0,
+    5000,
+    15000,
+    40000,
+    100000
+   ],
+   "perk": "每升一層，家裡變寬、可以多擺 4 件家具、水族箱多養 4 隻",
+   "floorNeeds": [
+    null,
+    {
+     "wood": 20,
+     "stone": 10
+    },
+    {
+     "wood": 40,
+     "stone": 30,
+     "copper_ore": 5
+    },
+    {
+     "wood": 80,
+     "stone": 60,
+     "iron_ore": 8
+    },
+    {
+     "wood": 150,
+     "stone": 120,
+     "gold_ore": 6
+    }
+   ]
+  },
+  {
+   "id": "barn",
+   "name": "農舍",
+   "floorPrices": [
+    0,
+    4000,
+    12000,
+    30000,
+    80000
+   ],
+   "perk": "每升一層農舍變寬，多養 4 隻牧場動物",
+   "floorNeeds": [
+    null,
+    {
+     "wood": 20,
+     "stone": 10
+    },
+    {
+     "wood": 40,
+     "stone": 30,
+     "copper_ore": 5
+    },
+    {
+     "wood": 80,
+     "stone": 60,
+     "iron_ore": 8
+    },
+    {
+     "wood": 150,
+     "stone": 120,
+     "gold_ore": 6
+    }
+   ]
+  },
+  {
+   "id": "coop",
+   "name": "養雞樓",
+   "floorPrices": [
+    0,
+    3000,
+    9000,
+    24000,
+    60000
+   ],
+   "perk": "每升一層養雞樓變寬，多養 4 隻禽類",
+   "floorNeeds": [
+    null,
+    {
+     "wood": 20,
+     "stone": 10
+    },
+    {
+     "wood": 40,
+     "stone": 30,
+     "copper_ore": 5
+    },
+    {
+     "wood": 80,
+     "stone": 60,
+     "iron_ore": 8
+    },
+    {
+     "wood": 150,
+     "stone": 120,
+     "gold_ore": 6
+    }
+   ]
+  },
+  {
+   "id": "mushroom",
+   "name": "蘑菇培育房",
+   "floorPrices": [
+    0,
+    3500,
+    10000,
+    26000,
+    70000
+   ],
+   "perk": "每升一層多 6 個菇架",
+   "floorNeeds": [
+    null,
+    {
+     "wood": 20,
+     "stone": 10
+    },
+    {
+     "wood": 40,
+     "stone": 30,
+     "copper_ore": 5
+    },
+    {
+     "wood": 80,
+     "stone": 60,
+     "iron_ore": 8
+    },
+    {
+     "wood": 150,
+     "stone": 120,
+     "gold_ore": 6
+    }
+   ]
+  }
+ ]
+}

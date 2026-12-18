@@ -1,0 +1,232 @@
+{
+ "items": [
+  {
+   "id": "turnip_stool",
+   "name": "蕪菁小凳",
+   "desc": "新手也做得出來的小凳子",
+   "needs": {
+    "turnip": 5
+   },
+   "w": 1,
+   "h": 1,
+   "z": 22,
+   "color": "#f3e9f7"
+  },
+  {
+   "id": "strawberry_lamp",
+   "name": "太陽草莓燈",
+   "desc": "整顆發光太陽草莓做的落地燈，晚上不用開燈",
+   "needs": {
+    "giant_strawberry": 1
+   },
+   "w": 1,
+   "h": 1,
+   "z": 96,
+   "color": "#ff5a6e"
+  },
+  {
+   "id": "pumpkin_house",
+   "name": "南瓜屋",
+   "desc": "把遮天巨型南瓜挖空，人可以住進去",
+   "needs": {
+    "giant_pumpkin": 1
+   },
+   "w": 3,
+   "h": 2,
+   "z": 120,
+   "color": "#f08a24"
+  },
+  {
+   "id": "watermelon_sofa",
+   "name": "巨型西瓜沙發",
+   "desc": "半顆巨型西瓜挖成的沙發，坐下去涼涼的",
+   "needs": {
+    "giant_watermelon": 1
+   },
+   "w": 3,
+   "h": 1,
+   "z": 60,
+   "color": "#2f9a4a"
+  },
+  {
+   "id": "turnip_statue",
+   "name": "巨型蕪菁雕像",
+   "desc": "比人還高的蕪菁，純粹拿來炫耀",
+   "needs": {
+    "giant_turnip": 1
+   },
+   "w": 2,
+   "h": 2,
+   "z": 110,
+   "color": "#e9d8f5"
+  },
+  {
+   "id": "truffle_tower",
+   "name": "松露香氛塔",
+   "desc": "整間屋子都是高級的味道",
+   "needs": {
+    "truffle": 3
+   },
+   "w": 1,
+   "h": 1,
+   "z": 70,
+   "color": "#3a2f2f"
+  },
+  {
+   "id": "wood_table",
+   "name": "原木餐桌",
+   "desc": "結實的原木桌",
+   "needs": {
+    "wood": 10
+   },
+   "w": 2,
+   "h": 1,
+   "z": 44,
+   "color": "#a8763a"
+  },
+  {
+   "id": "wood_chair",
+   "name": "原木椅",
+   "desc": "配餐桌剛好",
+   "needs": {
+    "wood": 4
+   },
+   "w": 1,
+   "h": 1,
+   "z": 48,
+   "color": "#a8763a"
+  },
+  {
+   "id": "bookshelf",
+   "name": "書櫃",
+   "desc": "放滿農業書",
+   "needs": {
+    "wood": 14
+   },
+   "w": 2,
+   "h": 1,
+   "z": 90,
+   "color": "#8a5a2b"
+  },
+  {
+   "id": "fireplace",
+   "name": "石砌壁爐",
+   "desc": "冬天的好朋友",
+   "needs": {
+    "stone": 20,
+    "coal": 4
+   },
+   "w": 2,
+   "h": 1,
+   "z": 84,
+   "color": "#8c8f94"
+  },
+  {
+   "id": "stone_lamp",
+   "name": "石燈籠",
+   "desc": "溫暖的光",
+   "needs": {
+    "stone": 8,
+    "coal": 1
+   },
+   "w": 1,
+   "h": 1,
+   "z": 70,
+   "color": "#a0a4aa"
+  },
+  {
+   "id": "flower_vase",
+   "name": "野花花瓶",
+   "desc": "每天都有好心情",
+   "needs": {
+    "clay": 3,
+    "wild_flower": 4
+   },
+   "w": 1,
+   "h": 1,
+   "z": 60,
+   "color": "#ff8ac8"
+  },
+  {
+   "id": "fish_tank",
+   "name": "觀賞魚缸",
+   "desc": "把池子搬進客廳",
+   "needs": {
+    "crystal": 1,
+    "koi": 2,
+    "stone": 4
+   },
+   "w": 2,
+   "h": 1,
+   "z": 70,
+   "color": "#3a8fd6"
+  },
+  {
+   "id": "crystal_chandelier",
+   "name": "水晶吊燈",
+   "desc": "閃到睜不開眼",
+   "needs": {
+    "crystal": 4,
+    "gold_ore": 2
+   },
+   "w": 1,
+   "h": 1,
+   "z": 96,
+   "color": "#8ad0ff"
+  },
+  {
+   "id": "golden_statue",
+   "name": "黃金農夫像",
+   "desc": "獻給最努力的你",
+   "needs": {
+    "gold_ore": 10,
+    "stone": 10
+   },
+   "w": 1,
+   "h": 1,
+   "z": 100,
+   "color": "#ffd21f"
+  },
+  {
+   "id": "wool_sofa",
+   "name": "雲朵羊毛沙發",
+   "desc": "坐下去就不想起來",
+   "needs": {
+    "wool": 6,
+    "wood": 6
+   },
+   "w": 3,
+   "h": 1,
+   "z": 60,
+   "color": "#f5f0e0"
+  },
+  {
+   "id": "shell_bed",
+   "name": "貝殼大床",
+   "desc": "睡在海的懷抱",
+   "needs": {
+    "seashell": 10,
+    "coral": 2,
+    "wool": 2
+   },
+   "w": 2,
+   "h": 2,
+   "z": 56,
+   "color": "#ffb0c8"
+  },
+  {
+   "id": "fossil_display",
+   "name": "化石展示櫃",
+   "desc": "考古學家的夢",
+   "needs": {
+    "fossil": 1,
+    "wood": 6,
+    "crystal": 1
+   },
+   "w": 1,
+   "h": 1,
+   "z": 74,
+   "color": "#c8b89a"
+  }
+ ]
+}

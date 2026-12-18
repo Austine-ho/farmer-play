@@ -1,0 +1,112 @@
+{
+ "items": [
+  {
+   "id": "shiitake",
+   "name": "香菇",
+   "growDays": 2,
+   "sporePrice": 30,
+   "sellPrice": 90,
+   "color": "#8a5a3a",
+   "special": ""
+  },
+  {
+   "id": "kingoyster",
+   "name": "杏鮑菇",
+   "growDays": 2,
+   "sporePrice": 35,
+   "sellPrice": 100,
+   "color": "#e8dcc0",
+   "special": ""
+  },
+  {
+   "id": "enoki",
+   "name": "金針菇",
+   "growDays": 2,
+   "sporePrice": 30,
+   "sellPrice": 85,
+   "color": "#f7f1d8",
+   "special": ""
+  },
+  {
+   "id": "woodear",
+   "name": "木耳",
+   "growDays": 3,
+   "sporePrice": 40,
+   "sellPrice": 120,
+   "color": "#3a2a2a",
+   "special": ""
+  },
+  {
+   "id": "shimeji",
+   "name": "鴻喜菇",
+   "growDays": 3,
+   "sporePrice": 45,
+   "sellPrice": 130,
+   "color": "#c9b08a",
+   "special": ""
+  },
+  {
+   "id": "lionsmane",
+   "name": "猴頭菇",
+   "growDays": 4,
+   "sporePrice": 90,
+   "sellPrice": 260,
+   "color": "#f3ead0",
+   "special": ""
+  },
+  {
+   "id": "morel",
+   "name": "羊肚菌",
+   "growDays": 5,
+   "sporePrice": 160,
+   "sellPrice": 460,
+   "color": "#a8834f",
+   "special": ""
+  },
+  {
+   "id": "truffle",
+   "name": "松露",
+   "growDays": 7,
+   "sporePrice": 500,
+   "sellPrice": 1800,
+   "color": "#2a2222",
+   "special": "稀有"
+  },
+  {
+   "id": "lingzhi",
+   "name": "靈芝",
+   "growDays": 7,
+   "sporePrice": 450,
+   "sellPrice": 1500,
+   "color": "#b5422a",
+   "special": "稀有"
+  },
+  {
+   "id": "firefly",
+   "name": "夜光螢火菇",
+   "growDays": 4,
+   "sporePrice": 200,
+   "sellPrice": 560,
+   "color": "#7dffb0",
+   "special": "晚上會發光"
+  },
+  {
+   "id": "bouncy",
+   "name": "巨大彈跳毒蠅傘",
+   "growDays": 5,
+   "sporePrice": 260,
+   "sellPrice": 700,
+   "color": "#ff3b3b",
+   "special": "可當彈簧床跳"
+  },
+  {
+   "id": "rainbow",
+   "name": "彩虹神仙菇",
+   "growDays": 8,
+   "sporePrice": 900,
+   "sellPrice": 3200,
+   "color": "#ff9ae8",
+   "special": "傳說級"
+  }
+ ]
+}

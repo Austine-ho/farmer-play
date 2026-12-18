@@ -1,0 +1,456 @@
+{
+ "items": [
+  {
+   "id": "turnip",
+   "name": "蕪菁",
+   "season": "spring",
+   "growDays": 2,
+   "seedPrice": 20,
+   "sellPrice": 60,
+   "color": "#f3e9f7"
+  },
+  {
+   "id": "potato",
+   "name": "馬鈴薯",
+   "season": "spring",
+   "growDays": 3,
+   "seedPrice": 40,
+   "sellPrice": 110,
+   "color": "#c9a36a"
+  },
+  {
+   "id": "strawberry",
+   "name": "草莓",
+   "season": "spring",
+   "growDays": 4,
+   "seedPrice": 80,
+   "sellPrice": 220,
+   "color": "#e8374f"
+  },
+  {
+   "id": "cabbage",
+   "name": "高麗菜",
+   "season": "spring",
+   "growDays": 5,
+   "seedPrice": 100,
+   "sellPrice": 300,
+   "color": "#9bd36b"
+  },
+  {
+   "id": "pea",
+   "name": "豌豆",
+   "season": "spring",
+   "growDays": 3,
+   "seedPrice": 50,
+   "sellPrice": 130,
+   "color": "#6fbf4a"
+  },
+  {
+   "id": "tulip",
+   "name": "鬱金香",
+   "season": "spring",
+   "growDays": 3,
+   "seedPrice": 60,
+   "sellPrice": 160,
+   "color": "#ff7fb0"
+  },
+  {
+   "id": "springtea",
+   "name": "春茶",
+   "season": "spring",
+   "growDays": 5,
+   "seedPrice": 120,
+   "sellPrice": 340,
+   "color": "#4f9a52"
+  },
+  {
+   "id": "tomato",
+   "name": "番茄",
+   "season": "summer",
+   "growDays": 3,
+   "seedPrice": 50,
+   "sellPrice": 140,
+   "color": "#e5432f"
+  },
+  {
+   "id": "corn",
+   "name": "玉米",
+   "season": "summer",
+   "growDays": 4,
+   "seedPrice": 80,
+   "sellPrice": 220,
+   "color": "#f2cf3a"
+  },
+  {
+   "id": "watermelon",
+   "name": "西瓜",
+   "season": "summer",
+   "growDays": 5,
+   "seedPrice": 150,
+   "sellPrice": 420,
+   "color": "#2f9a4a"
+  },
+  {
+   "id": "pineapple",
+   "name": "鳳梨",
+   "season": "summer",
+   "growDays": 6,
+   "seedPrice": 200,
+   "sellPrice": 560,
+   "color": "#e8b82f"
+  },
+  {
+   "id": "pumpkin",
+   "name": "南瓜",
+   "season": "summer",
+   "growDays": 5,
+   "seedPrice": 160,
+   "sellPrice": 450,
+   "color": "#f08a24"
+  },
+  {
+   "id": "sunflower",
+   "name": "向日葵",
+   "season": "summer",
+   "growDays": 3,
+   "seedPrice": 60,
+   "sellPrice": 170,
+   "color": "#ffd21f"
+  },
+  {
+   "id": "chili",
+   "name": "辣椒",
+   "season": "summer",
+   "growDays": 3,
+   "seedPrice": 50,
+   "sellPrice": 150,
+   "color": "#d9261c"
+  },
+  {
+   "id": "melon",
+   "name": "哈密瓜",
+   "season": "summer",
+   "growDays": 5,
+   "seedPrice": 170,
+   "sellPrice": 470,
+   "color": "#cfe08a"
+  },
+  {
+   "id": "eggplant",
+   "name": "茄子",
+   "season": "autumn",
+   "growDays": 3,
+   "seedPrice": 60,
+   "sellPrice": 170,
+   "color": "#6a3fa0"
+  },
+  {
+   "id": "sweetpotato",
+   "name": "番薯",
+   "season": "autumn",
+   "growDays": 4,
+   "seedPrice": 70,
+   "sellPrice": 200,
+   "color": "#c2603a"
+  },
+  {
+   "id": "carrot",
+   "name": "胡蘿蔔",
+   "season": "autumn",
+   "growDays": 3,
+   "seedPrice": 50,
+   "sellPrice": 140,
+   "color": "#f28c28"
+  },
+  {
+   "id": "redcarrot",
+   "name": "紅蘿蔔",
+   "season": "autumn",
+   "growDays": 3,
+   "seedPrice": 55,
+   "sellPrice": 150,
+   "color": "#e0522a"
+  },
+  {
+   "id": "grape",
+   "name": "葡萄",
+   "season": "autumn",
+   "growDays": 5,
+   "seedPrice": 160,
+   "sellPrice": 440,
+   "color": "#7a3fb5"
+  },
+  {
+   "id": "blueberry",
+   "name": "藍莓",
+   "season": "autumn",
+   "growDays": 4,
+   "seedPrice": 120,
+   "sellPrice": 330,
+   "color": "#3f5fd0"
+  },
+  {
+   "id": "coffee",
+   "name": "咖啡豆",
+   "season": "autumn",
+   "growDays": 6,
+   "seedPrice": 220,
+   "sellPrice": 620,
+   "color": "#6b3d22"
+  },
+  {
+   "id": "magicmum",
+   "name": "魔法秋菊",
+   "season": "autumn",
+   "growDays": 5,
+   "seedPrice": 260,
+   "sellPrice": 760,
+   "color": "#c86bff"
+  },
+  {
+   "id": "daikon",
+   "name": "白蘿蔔",
+   "season": "winter",
+   "growDays": 3,
+   "seedPrice": 60,
+   "sellPrice": 170,
+   "color": "#f5f5ef"
+  },
+  {
+   "id": "iceflower",
+   "name": "冰雪花",
+   "season": "winter",
+   "growDays": 4,
+   "seedPrice": 150,
+   "sellPrice": 430,
+   "color": "#a8e6ff"
+  },
+  {
+   "id": "cocoa",
+   "name": "可可豆",
+   "season": "winter",
+   "growDays": 6,
+   "seedPrice": 240,
+   "sellPrice": 680,
+   "color": "#5a3320"
+  },
+  {
+   "id": "goldapple",
+   "name": "黃金蘋果",
+   "season": "winter",
+   "growDays": 7,
+   "seedPrice": 800,
+   "sellPrice": 2600,
+   "color": "#ffd43a"
+  },
+  {
+   "id": "rainbowstar",
+   "name": "彩虹星果",
+   "season": "winter",
+   "growDays": 8,
+   "seedPrice": 1200,
+   "sellPrice": 4200,
+   "color": "#ff7ae0"
+  },
+  {
+   "id": "asparagus",
+   "name": "蘆筍",
+   "season": "spring",
+   "growDays": 3,
+   "seedPrice": 45,
+   "sellPrice": 130,
+   "color": "#7fbf5a"
+  },
+  {
+   "id": "garlic",
+   "name": "大蒜",
+   "season": "spring",
+   "growDays": 3,
+   "seedPrice": 35,
+   "sellPrice": 105,
+   "color": "#f0ead8"
+  },
+  {
+   "id": "lettuce",
+   "name": "萵苣",
+   "season": "spring",
+   "growDays": 2,
+   "seedPrice": 25,
+   "sellPrice": 70,
+   "color": "#9fdc6a"
+  },
+  {
+   "id": "rhubarb",
+   "name": "大黃",
+   "season": "spring",
+   "growDays": 5,
+   "seedPrice": 90,
+   "sellPrice": 300,
+   "color": "#d0486a"
+  },
+  {
+   "id": "lavender",
+   "name": "薰衣草",
+   "season": "spring",
+   "growDays": 4,
+   "seedPrice": 70,
+   "sellPrice": 220,
+   "color": "#a78ae0"
+  },
+  {
+   "id": "bellpepper",
+   "name": "彩椒",
+   "season": "summer",
+   "growDays": 3,
+   "seedPrice": 50,
+   "sellPrice": 150,
+   "color": "#f0b030"
+  },
+  {
+   "id": "cucumber",
+   "name": "小黃瓜",
+   "season": "summer",
+   "growDays": 2,
+   "seedPrice": 30,
+   "sellPrice": 85,
+   "color": "#5fae4a"
+  },
+  {
+   "id": "okra",
+   "name": "秋葵",
+   "season": "summer",
+   "growDays": 3,
+   "seedPrice": 45,
+   "sellPrice": 135,
+   "color": "#6fae5a"
+  },
+  {
+   "id": "hops",
+   "name": "啤酒花",
+   "season": "summer",
+   "growDays": 4,
+   "seedPrice": 80,
+   "sellPrice": 250,
+   "color": "#b8d86a"
+  },
+  {
+   "id": "lotus",
+   "name": "蓮花",
+   "season": "summer",
+   "growDays": 6,
+   "seedPrice": 160,
+   "sellPrice": 560,
+   "color": "#ff9ac0"
+  },
+  {
+   "id": "rice",
+   "name": "稻米",
+   "season": "autumn",
+   "growDays": 4,
+   "seedPrice": 55,
+   "sellPrice": 180,
+   "color": "#e8d070"
+  },
+  {
+   "id": "wheat",
+   "name": "小麥",
+   "season": "autumn",
+   "growDays": 3,
+   "seedPrice": 30,
+   "sellPrice": 95,
+   "color": "#e0b850"
+  },
+  {
+   "id": "beet",
+   "name": "甜菜",
+   "season": "autumn",
+   "growDays": 3,
+   "seedPrice": 40,
+   "sellPrice": 125,
+   "color": "#a0285a"
+  },
+  {
+   "id": "taro",
+   "name": "芋頭",
+   "season": "autumn",
+   "growDays": 5,
+   "seedPrice": 90,
+   "sellPrice": 310,
+   "color": "#9a7ab0"
+  },
+  {
+   "id": "peanut",
+   "name": "花生",
+   "season": "autumn",
+   "growDays": 4,
+   "seedPrice": 60,
+   "sellPrice": 200,
+   "color": "#d0a060"
+  },
+  {
+   "id": "spinach",
+   "name": "菠菜",
+   "season": "winter",
+   "growDays": 2,
+   "seedPrice": 30,
+   "sellPrice": 80,
+   "color": "#3f9a4a"
+  },
+  {
+   "id": "leek",
+   "name": "青蔥",
+   "season": "winter",
+   "growDays": 3,
+   "seedPrice": 45,
+   "sellPrice": 130,
+   "color": "#8fd070"
+  },
+  {
+   "id": "snowpea",
+   "name": "荷蘭豆",
+   "season": "winter",
+   "growDays": 3,
+   "seedPrice": 50,
+   "sellPrice": 150,
+   "color": "#a0e080"
+  },
+  {
+   "id": "wintermelon",
+   "name": "冬瓜",
+   "season": "winter",
+   "growDays": 6,
+   "seedPrice": 180,
+   "sellPrice": 640,
+   "color": "#b8d8b0"
+  },
+  {
+   "id": "ginseng",
+   "name": "人蔘",
+   "season": "winter",
+   "growDays": 8,
+   "seedPrice": 600,
+   "sellPrice": 2200,
+   "color": "#e0c090"
+  },
+  {
+   "id": "candycane",
+   "name": "拐杖糖",
+   "season": "winter",
+   "growDays": 5,
+   "seedPrice": 300,
+   "sellPrice": 950,
+   "color": "#f04a5a",
+   "rare": true
+  },
+  {
+   "id": "dinomelon",
+   "name": "恐龍瓜",
+   "season": "summer",
+   "growDays": 7,
+   "seedPrice": 500,
+   "sellPrice": 2100,
+   "color": "#5a9a3a",
+   "rare": true
+  }
+ ]
+}

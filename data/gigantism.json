@@ -1,0 +1,41 @@
+{
+ "crop": {
+  "blockSize": 3,
+  "baseChance": 0.25,
+  "nutrientChance": 1,
+  "scale": 3,
+  "sellMultiplier": 30
+ },
+ "items": [
+  {
+   "sourceId": "pumpkin",
+   "name": "遮天巨型南瓜",
+   "note": "可挖空做成南瓜屋（Phase 3）"
+  },
+  {
+   "sourceId": "watermelon",
+   "name": "遮天巨型西瓜",
+   "note": "可做成西瓜沙發（Phase 3）"
+  },
+  {
+   "sourceId": "strawberry",
+   "name": "發光太陽草莓",
+   "note": "晚上會發光"
+  },
+  {
+   "sourceId": "sunflower",
+   "name": "擎天向日葵",
+   "note": ""
+  },
+  {
+   "sourceId": "goldapple",
+   "name": "巨型黃金蘋果",
+   "note": "天價"
+  },
+  {
+   "sourceId": "rainbowstar",
+   "name": "巨型彩虹星果",
+   "note": "傳說級"
+  }
+ ]
+}

@@ -1,0 +1,1092 @@
+{
+ "items": [
+  {
+   "id": "nutrient",
+   "name": "營養液",
+   "price": 30,
+   "sellPrice": 0,
+   "color": "#4fe0ff",
+   "desc": "3×3 同作物都施過，成熟後必定融合成巨型作物"
+  },
+  {
+   "id": "feed",
+   "name": "飼料",
+   "price": 10,
+   "sellPrice": 0,
+   "color": "#d8b46a",
+   "desc": "餵動物與魚池，一次用一份"
+  },
+  {
+   "id": "premium_feed",
+   "name": "特製飼料",
+   "price": 60,
+   "sellPrice": 0,
+   "color": "#ffcf3a",
+   "desc": "餵了愛心與巨化指數加倍"
+  },
+  {
+   "id": "trap_net",
+   "name": "捕獸網",
+   "price": 80,
+   "sellPrice": 0,
+   "color": "#9aa3ad",
+   "desc": "山區捕捉用，成功率普通"
+  },
+  {
+   "id": "trap_cage",
+   "name": "誘餌籠",
+   "price": 200,
+   "sellPrice": 0,
+   "color": "#a8763a",
+   "desc": "山區捕捉用，成功率高"
+  },
+  {
+   "id": "sleep_fruit",
+   "name": "麻醉果實",
+   "price": 350,
+   "sellPrice": 0,
+   "color": "#9a5ad0",
+   "desc": "山區捕捉用，幾乎必中"
+  },
+  {
+   "id": "egg",
+   "name": "雞蛋",
+   "price": 0,
+   "sellPrice": 50,
+   "color": "#fff6e0",
+   "desc": ""
+  },
+  {
+   "id": "silkie_egg",
+   "name": "烏骨雞蛋",
+   "price": 0,
+   "sellPrice": 110,
+   "color": "#cfe6d0",
+   "desc": ""
+  },
+  {
+   "id": "duck_egg",
+   "name": "鴨蛋",
+   "price": 0,
+   "sellPrice": 80,
+   "color": "#d8ecf0",
+   "desc": ""
+  },
+  {
+   "id": "goose_egg",
+   "name": "鵝蛋",
+   "price": 0,
+   "sellPrice": 180,
+   "color": "#f4f4ec",
+   "desc": ""
+  },
+  {
+   "id": "quail_egg",
+   "name": "鵪鶉蛋",
+   "price": 0,
+   "sellPrice": 60,
+   "color": "#d8c8a8",
+   "desc": ""
+  },
+  {
+   "id": "feather",
+   "name": "華麗羽毛",
+   "price": 0,
+   "sellPrice": 600,
+   "color": "#2fb0a0",
+   "desc": ""
+  },
+  {
+   "id": "milk",
+   "name": "牛奶",
+   "price": 0,
+   "sellPrice": 120,
+   "color": "#ffffff",
+   "desc": ""
+  },
+  {
+   "id": "wagyu_milk",
+   "name": "和牛鮮乳",
+   "price": 0,
+   "sellPrice": 400,
+   "color": "#fff0c8",
+   "desc": ""
+  },
+  {
+   "id": "wool",
+   "name": "羊毛",
+   "price": 0,
+   "sellPrice": 300,
+   "color": "#f5f0e0",
+   "desc": ""
+  },
+  {
+   "id": "black_wool",
+   "name": "黑面羊毛",
+   "price": 0,
+   "sellPrice": 420,
+   "color": "#c8c0b0",
+   "desc": ""
+  },
+  {
+   "id": "alpaca_fleece",
+   "name": "羊駝毛",
+   "price": 0,
+   "sellPrice": 650,
+   "color": "#e0c090",
+   "desc": ""
+  },
+  {
+   "id": "rabbit_fur",
+   "name": "兔毛",
+   "price": 0,
+   "sellPrice": 200,
+   "color": "#b89a78",
+   "desc": ""
+  },
+  {
+   "id": "pheasant_egg",
+   "name": "山雞蛋",
+   "price": 0,
+   "sellPrice": 140,
+   "color": "#c8a078",
+   "desc": ""
+  },
+  {
+   "id": "nuts",
+   "name": "橡果堅果",
+   "price": 0,
+   "sellPrice": 90,
+   "color": "#a86a3a",
+   "desc": ""
+  },
+  {
+   "id": "antler",
+   "name": "鹿茸",
+   "price": 0,
+   "sellPrice": 900,
+   "color": "#c8a070",
+   "desc": ""
+  },
+  {
+   "id": "charm",
+   "name": "狐火護符",
+   "price": 0,
+   "sellPrice": 800,
+   "color": "#6ab8ff",
+   "desc": ""
+  },
+  {
+   "id": "treasure",
+   "name": "小寶物",
+   "price": 0,
+   "sellPrice": 350,
+   "color": "#ffd24a",
+   "desc": ""
+  },
+  {
+   "id": "golden_egg",
+   "name": "恐龍級黃金蛋",
+   "price": 0,
+   "sellPrice": 8000,
+   "color": "#ffd21f",
+   "desc": ""
+  },
+  {
+   "id": "cloud_wool",
+   "name": "雲朵羊毛",
+   "price": 0,
+   "sellPrice": 2500,
+   "color": "#eef6ff",
+   "desc": ""
+  },
+  {
+   "id": "cheese",
+   "name": "起司",
+   "price": 0,
+   "sellPrice": 380,
+   "color": "#ffd24a",
+   "desc": "牛奶加工"
+  },
+  {
+   "id": "yarn",
+   "name": "毛線",
+   "price": 0,
+   "sellPrice": 800,
+   "color": "#e86a8a",
+   "desc": "羊毛加工"
+  },
+  {
+   "id": "truffle_oil",
+   "name": "松露油",
+   "price": 0,
+   "sellPrice": 5000,
+   "color": "#6a5a2a",
+   "desc": "松露加工"
+  },
+  {
+   "id": "pearl_gem",
+   "name": "珍珠",
+   "price": 0,
+   "sellPrice": 1500,
+   "color": "#f4f0ff",
+   "desc": ""
+  },
+  {
+   "id": "night_pearl",
+   "name": "七彩夜明珠",
+   "price": 0,
+   "sellPrice": 9000,
+   "color": "#c8a8ff",
+   "desc": ""
+  },
+  {
+   "id": "wood",
+   "name": "木材",
+   "price": 0,
+   "sellPrice": 20,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "stone",
+   "name": "石頭",
+   "price": 0,
+   "sellPrice": 15,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "coal",
+   "name": "煤炭",
+   "price": 0,
+   "sellPrice": 40,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "clay",
+   "name": "黏土",
+   "price": 0,
+   "sellPrice": 30,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "copper_ore",
+   "name": "銅礦",
+   "price": 0,
+   "sellPrice": 60,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "iron_ore",
+   "name": "鐵礦",
+   "price": 0,
+   "sellPrice": 110,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "gold_ore",
+   "name": "金礦",
+   "price": 0,
+   "sellPrice": 260,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "crystal",
+   "name": "水晶",
+   "price": 0,
+   "sellPrice": 480,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "amber",
+   "name": "琥珀",
+   "price": 0,
+   "sellPrice": 700,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "fossil",
+   "name": "化石",
+   "price": 0,
+   "sellPrice": 900,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "herb",
+   "name": "藥草",
+   "price": 0,
+   "sellPrice": 35,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "wildberry",
+   "name": "野莓",
+   "price": 0,
+   "sellPrice": 45,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "honey",
+   "name": "蜂蜜",
+   "price": 0,
+   "sellPrice": 160,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "bamboo_shoot",
+   "name": "春筍",
+   "price": 0,
+   "sellPrice": 70,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "wild_flower",
+   "name": "野花",
+   "price": 0,
+   "sellPrice": 40,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "four_leaf_clover",
+   "name": "四葉幸運草",
+   "price": 0,
+   "sellPrice": 300,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "chestnut",
+   "name": "栗子",
+   "price": 0,
+   "sellPrice": 65,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "pinecone",
+   "name": "松果",
+   "price": 0,
+   "sellPrice": 25,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "snow_lotus",
+   "name": "雪蓮",
+   "price": 0,
+   "sellPrice": 520,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "seashell",
+   "name": "貝殼",
+   "price": 0,
+   "sellPrice": 35,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "starfish",
+   "name": "海星",
+   "price": 0,
+   "sellPrice": 80,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "coral",
+   "name": "珊瑚",
+   "price": 0,
+   "sellPrice": 220,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "driftwood",
+   "name": "漂流木",
+   "price": 0,
+   "sellPrice": 30,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "seaweed",
+   "name": "海藻",
+   "price": 0,
+   "sellPrice": 25,
+   "color": "#b0a080",
+   "desc": ""
+  },
+  {
+   "id": "cherry",
+   "name": "櫻桃",
+   "price": 0,
+   "sellPrice": 140,
+   "color": "#e0304a",
+   "desc": "春季的果樹會結"
+  },
+  {
+   "id": "peach",
+   "name": "水蜜桃",
+   "price": 0,
+   "sellPrice": 190,
+   "color": "#ffb0a0",
+   "desc": "夏季的果樹會結"
+  },
+  {
+   "id": "lemon",
+   "name": "檸檬",
+   "price": 0,
+   "sellPrice": 150,
+   "color": "#ffe040",
+   "desc": "夏季的果樹會結"
+  },
+  {
+   "id": "pear",
+   "name": "水梨",
+   "price": 0,
+   "sellPrice": 170,
+   "color": "#d8d070",
+   "desc": "秋季的果樹會結"
+  },
+  {
+   "id": "persimmon",
+   "name": "柿子",
+   "price": 0,
+   "sellPrice": 210,
+   "color": "#ff8a2a",
+   "desc": "秋季的果樹會結"
+  },
+  {
+   "id": "orange",
+   "name": "橘子",
+   "price": 0,
+   "sellPrice": 230,
+   "color": "#ffa020",
+   "desc": "冬季的果樹會結"
+  },
+  {
+   "id": "mayo",
+   "name": "美乃滋",
+   "price": 0,
+   "sellPrice": 160,
+   "color": "#fff0c0",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "butter",
+   "name": "奶油",
+   "price": 0,
+   "sellPrice": 320,
+   "color": "#ffe070",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "wine",
+   "name": "葡萄酒",
+   "price": 0,
+   "sellPrice": 1300,
+   "color": "#7a2a5a",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "pickles",
+   "name": "醃黃瓜",
+   "price": 0,
+   "sellPrice": 420,
+   "color": "#8fbf5a",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "black_tea",
+   "name": "紅茶",
+   "price": 0,
+   "sellPrice": 520,
+   "color": "#b05a2a",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "roast_coffee",
+   "name": "烘焙咖啡豆",
+   "price": 0,
+   "sellPrice": 900,
+   "color": "#6a3a1a",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "chocolate",
+   "name": "巧克力",
+   "price": 0,
+   "sellPrice": 1500,
+   "color": "#5a3018",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "flour",
+   "name": "麵粉",
+   "price": 0,
+   "sellPrice": 300,
+   "color": "#f4ecd8",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "rice_bag",
+   "name": "白米",
+   "price": 0,
+   "sellPrice": 520,
+   "color": "#f8f4e8",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "dried_mushroom",
+   "name": "香菇乾",
+   "price": 0,
+   "sellPrice": 520,
+   "color": "#8a5a3a",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "smoked_fish",
+   "name": "燻鮭魚",
+   "price": 0,
+   "sellPrice": 900,
+   "color": "#e07a4a",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "beer",
+   "name": "啤酒",
+   "price": 0,
+   "sellPrice": 1100,
+   "color": "#f0b030",
+   "desc": "加工機做的"
+  },
+  {
+   "id": "old_boot",
+   "name": "舊靴子",
+   "price": 0,
+   "sellPrice": 5,
+   "color": "#6a4a2a",
+   "desc": "釣到的垃圾。阿磚說可以拿來種花。"
+  },
+  {
+   "id": "tin_can",
+   "name": "空罐頭",
+   "price": 0,
+   "sellPrice": 5,
+   "color": "#9aa3ad",
+   "desc": "釣到的垃圾，拿去回收吧。"
+  },
+  {
+   "id": "message_bottle",
+   "name": "瓶中信",
+   "price": 0,
+   "sellPrice": 300,
+   "color": "#8ad0c8",
+   "desc": "海上漂來的瓶子，裡面有一張藏寶圖的碎片。"
+  },
+  {
+   "id": "treasure_chest",
+   "name": "海底寶箱",
+   "price": 0,
+   "sellPrice": 3000,
+   "color": "#d9a441",
+   "desc": "沉在海底的寶箱，沉甸甸的。"
+  },
+  {
+   "id": "star_fragment",
+   "name": "星星碎片",
+   "price": 0,
+   "sellPrice": 800,
+   "color": "#ffe066",
+   "desc": "流星雨的夜晚掉在地上的碎片，還微微發光。"
+  },
+  {
+   "id": "night_bloom",
+   "name": "曇花",
+   "price": 0,
+   "sellPrice": 600,
+   "color": "#f4f0ff",
+   "desc": "只在深夜開幾個小時的花，天亮就謝了。"
+  },
+  {
+   "id": "firefly_jar",
+   "name": "螢火蟲瓶",
+   "price": 0,
+   "sellPrice": 250,
+   "color": "#c8f06a",
+   "desc": "夏夜用捕蟲網抓到的螢火蟲。"
+  },
+  {
+   "id": "bait",
+   "name": "魚餌",
+   "price": 30,
+   "sellPrice": 0,
+   "color": "#e08a8a",
+   "desc": "釣魚時自動使用，大魚更容易上鉤，一竿用一個。"
+  },
+  {
+   "id": "trophy_gold",
+   "name": "金獎盃",
+   "price": 0,
+   "sellPrice": 0,
+   "color": "#ffd21f",
+   "desc": "比賽第一名的證明。"
+  },
+  {
+   "id": "trophy_silver",
+   "name": "銀獎盃",
+   "price": 0,
+   "sellPrice": 0,
+   "color": "#c8d0d8",
+   "desc": "比賽第二名的證明。"
+  },
+  {
+   "id": "trophy_bronze",
+   "name": "銅獎盃",
+   "price": 0,
+   "sellPrice": 0,
+   "color": "#c8743a",
+   "desc": "比賽第三名的證明。"
+  },
+  {
+   "id": "ribbon",
+   "name": "參加獎緞帶",
+   "price": 0,
+   "sellPrice": 0,
+   "color": "#4a7fd0",
+   "desc": "重在參與！"
+  },
+  {
+   "id": "candy_apple",
+   "name": "糖葫蘆蘋果",
+   "price": 150,
+   "sellPrice": 120,
+   "color": "#d0303a",
+   "desc": "祭典限定的甜點，村民都喜歡。"
+  },
+  {
+   "id": "mooncake",
+   "name": "祭典糰子",
+   "price": 200,
+   "sellPrice": 160,
+   "color": "#f0b0c8",
+   "desc": "祭典限定的三色糰子。"
+  },
+  {
+   "id": "festival_ticket",
+   "name": "祭典代幣",
+   "price": 0,
+   "sellPrice": 50,
+   "color": "#d0303a",
+   "desc": "祭典小遊戲贏來的代幣。"
+  },
+  {
+   "id": "coconut",
+   "name": "椰子",
+   "price": 400,
+   "sellPrice": 180,
+   "color": "#8a5a2b",
+   "desc": "椰子島的特產。"
+  },
+  {
+   "id": "banana",
+   "name": "香蕉",
+   "price": 350,
+   "sellPrice": 150,
+   "color": "#ffe066",
+   "desc": "椰子島的特產，猴子最愛。"
+  },
+  {
+   "id": "pineapple",
+   "name": "鳳梨",
+   "price": 600,
+   "sellPrice": 260,
+   "color": "#e0b030",
+   "desc": "島上才長得出來的甜鳳梨。"
+  },
+  {
+   "id": "mango",
+   "name": "芒果",
+   "price": 0,
+   "sellPrice": 320,
+   "color": "#f08a3a",
+   "desc": "熟透的島嶼芒果。"
+  },
+  {
+   "id": "gold_nugget",
+   "name": "金塊",
+   "price": 0,
+   "sellPrice": 1800,
+   "color": "#ffd21f",
+   "desc": "溪裡淘到的金塊。"
+  },
+  {
+   "id": "ruby",
+   "name": "紅寶石",
+   "price": 0,
+   "sellPrice": 2600,
+   "color": "#e0303a",
+   "desc": "山洞深處的寶石。"
+  },
+  {
+   "id": "emerald",
+   "name": "綠寶石",
+   "price": 0,
+   "sellPrice": 2400,
+   "color": "#30b060",
+   "desc": "山洞深處的寶石。"
+  },
+  {
+   "id": "silver_ore",
+   "name": "銀礦石",
+   "price": 0,
+   "sellPrice": 260,
+   "color": "#c8d0d8",
+   "desc": "山洞裡的銀礦。"
+  },
+  {
+   "id": "old_coin",
+   "name": "古錢幣",
+   "price": 0,
+   "sellPrice": 300,
+   "color": "#b08a4a",
+   "desc": "不知道哪個年代的錢幣。博物館和保險箱都用得到。"
+  },
+  {
+   "id": "treasure_map",
+   "name": "藏寶圖",
+   "price": 0,
+   "sellPrice": 1500,
+   "color": "#e8d0a0",
+   "desc": "帶在身上，島上挖寶會多挖出一份。"
+  },
+  {
+   "id": "aged_wine",
+   "name": "陳年酒",
+   "price": 0,
+   "sellPrice": 2400,
+   "color": "#6a1a3a",
+   "desc": "在地下室木桶裡熟成的好酒。"
+  },
+  {
+   "id": "aged_cheese",
+   "name": "熟成起司",
+   "price": 0,
+   "sellPrice": 1500,
+   "color": "#e8c040",
+   "desc": "在地下室熟成的起司。"
+  },
+  {
+   "id": "arcade_token",
+   "name": "遊戲代幣",
+   "price": 60,
+   "sellPrice": 20,
+   "color": "#c8d0d8",
+   "desc": "遊樂場的代幣，玩機台、換獎品都用它。"
+  },
+  {
+   "id": "plush",
+   "name": "兔子娃娃",
+   "price": 900,
+   "sellPrice": 400,
+   "color": "#f0a0c0",
+   "desc": "夾娃娃機的獎品，送人很討喜。"
+  },
+  {
+   "id": "coffee",
+   "name": "現煮咖啡",
+   "price": 250,
+   "sellPrice": 80,
+   "color": "#6a4a2a",
+   "desc": "喝了今天運氣好一級（放在背包、到咖啡廳吧台喝）。"
+  },
+  {
+   "id": "cake",
+   "name": "咖啡廳蛋糕",
+   "price": 300,
+   "sellPrice": 150,
+   "color": "#f0d0a0",
+   "desc": "送禮的好選擇。"
+  },
+  {
+   "id": "plush_bear",
+   "name": "小熊娃娃",
+   "price": 0,
+   "sellPrice": 450,
+   "color": "#b07a4a",
+   "desc": "夾娃娃機的獎品，送人很討喜。"
+  },
+  {
+   "id": "plush_cat",
+   "name": "貓咪娃娃",
+   "price": 0,
+   "sellPrice": 450,
+   "color": "#f0a040",
+   "desc": "夾娃娃機的獎品，送人很討喜。"
+  },
+  {
+   "id": "plush_dino",
+   "name": "恐龍娃娃",
+   "price": 0,
+   "sellPrice": 500,
+   "color": "#6ac06a",
+   "desc": "夾娃娃機的獎品，送人很討喜。"
+  },
+  {
+   "id": "plush_penguin",
+   "name": "企鵝娃娃",
+   "price": 0,
+   "sellPrice": 500,
+   "color": "#4a5a7a",
+   "desc": "夾娃娃機的獎品，送人很討喜。"
+  },
+  {
+   "id": "plush_panda",
+   "name": "熊貓娃娃",
+   "price": 0,
+   "sellPrice": 600,
+   "color": "#e8e8e8",
+   "desc": "夾娃娃機的獎品，送人很討喜。"
+  },
+  {
+   "id": "plush_unicorn",
+   "name": "獨角獸娃娃",
+   "price": 0,
+   "sellPrice": 800,
+   "color": "#f0b0e0",
+   "desc": "夾娃娃機的獎品，送人很討喜。"
+  },
+  {
+   "id": "plush_gold",
+   "name": "黃金熊娃娃",
+   "price": 0,
+   "sellPrice": 6000,
+   "color": "#ffd21f",
+   "desc": "夾娃娃機裡最難夾的大獎，又重又滑。"
+  },
+  {
+   "id": "capsule",
+   "name": "扭蛋",
+   "price": 0,
+   "sellPrice": 150,
+   "color": "#e8483a",
+   "desc": "夾到會當場打開，裡面是驚喜。"
+  },
+  {
+   "id": "mole_trophy",
+   "name": "地鼠獎盃",
+   "price": 0,
+   "sellPrice": 3000,
+   "color": "#ffd21f",
+   "desc": "打地鼠破 80 分的證明。"
+  },
+  {
+   "id": "dino_feather",
+   "name": "恐龍羽毛",
+   "price": 0,
+   "sellPrice": 600,
+   "color": "#7ac060",
+   "desc": "小型恐龍掉的彩色羽毛。"
+  },
+  {
+   "id": "dino_egg",
+   "name": "恐龍蛋",
+   "price": 0,
+   "sellPrice": 3000,
+   "color": "#e8e0c0",
+   "desc": "比西瓜還大的蛋。博物館很想要一顆。"
+  },
+  {
+   "id": "raptor_claw",
+   "name": "迅猛龍爪",
+   "price": 0,
+   "sellPrice": 1800,
+   "color": "#d8d0b0",
+   "desc": "彎彎的利爪，妖精工匠拿來做工具。"
+  },
+  {
+   "id": "armor_plate",
+   "name": "恐龍背甲",
+   "price": 0,
+   "sellPrice": 2200,
+   "color": "#8a7a5a",
+   "desc": "甲龍自然脫落的背甲，比鐵還硬。"
+  },
+  {
+   "id": "dino_horn",
+   "name": "恐龍角",
+   "price": 0,
+   "sellPrice": 2600,
+   "color": "#e0c890",
+   "desc": "三角龍換下來的角。"
+  },
+  {
+   "id": "dino_bone",
+   "name": "恐龍骨頭",
+   "price": 0,
+   "sellPrice": 900,
+   "color": "#f0e8d0",
+   "desc": "山谷裡撿到的大骨頭。"
+  },
+  {
+   "id": "giant_leaf",
+   "name": "巨木葉",
+   "price": 0,
+   "sellPrice": 200,
+   "color": "#3a9a4a",
+   "desc": "巨木掉下來的葉子，一片可以當雨傘。"
+  },
+  {
+   "id": "fairy_dust",
+   "name": "妖精粉",
+   "price": 2000,
+   "sellPrice": 800,
+   "color": "#ffd0f0",
+   "desc": "亮晶晶的粉。灑在野生動物身上，捕捉機率加倍。"
+  },
+  {
+   "id": "glowshroom",
+   "name": "螢光菇",
+   "price": 0,
+   "sellPrice": 350,
+   "color": "#7ae0d0",
+   "desc": "在黑暗裡發光的菇，妖精拿來煮藥水。"
+  },
+  {
+   "id": "growth_powder",
+   "name": "生長粉",
+   "price": 3000,
+   "sellPrice": 600,
+   "color": "#b0f07a",
+   "desc": "在背包裡使用：田裡所有作物立刻長一天。"
+  },
+  {
+   "id": "growth_potion",
+   "name": "生長藥水",
+   "price": 0,
+   "sellPrice": 1500,
+   "color": "#5ae0a0",
+   "desc": "在背包裡使用：田裡所有作物和蘑菇立刻長兩天。"
+  },
+  {
+   "id": "ice_crystal",
+   "name": "冰晶",
+   "price": 0,
+   "sellPrice": 500,
+   "color": "#c0e8ff",
+   "desc": "永遠不會融化的冰。"
+  },
+  {
+   "id": "cloudberry",
+   "name": "雲莓",
+   "price": 0,
+   "sellPrice": 280,
+   "color": "#f0a040",
+   "desc": "雪地裡的金黃莓果，馴鹿最愛。"
+  },
+  {
+   "id": "reindeer_milk",
+   "name": "馴鹿奶",
+   "price": 0,
+   "sellPrice": 700,
+   "color": "#fff8e8",
+   "desc": "又濃又香的馴鹿奶。"
+  },
+  {
+   "id": "snow_fur",
+   "name": "雪白毛皮",
+   "price": 0,
+   "sellPrice": 900,
+   "color": "#ffffff",
+   "desc": "雪地動物換下來的毛，又輕又暖。"
+  },
+  {
+   "id": "elf_cookie",
+   "name": "小精靈餅乾",
+   "price": 400,
+   "sellPrice": 150,
+   "color": "#d8a060",
+   "desc": "聖誕奶奶的招牌餅乾。帶著它，小精靈比較願意跟你走。"
+  },
+  {
+   "id": "hot_cocoa",
+   "name": "熱可可",
+   "price": 500,
+   "sellPrice": 250,
+   "color": "#7a4a2a",
+   "desc": "在背包裡使用：今日運勢 +1（一天一杯）。"
+  },
+  {
+   "id": "gingerbread",
+   "name": "薑餅人",
+   "price": 600,
+   "sellPrice": 300,
+   "color": "#c07a3a",
+   "desc": "聖誕老人的最愛。"
+  },
+  {
+   "id": "toy_wood",
+   "name": "木頭玩具",
+   "price": 0,
+   "sellPrice": 500,
+   "color": "#c89a5a",
+   "desc": "親手做的木馬。交到聖誕郵局可以加乖寶寶分數。"
+  },
+  {
+   "id": "toy_doll",
+   "name": "布娃娃",
+   "price": 0,
+   "sellPrice": 1100,
+   "color": "#f0a0b0",
+   "desc": "親手縫的娃娃。交到聖誕郵局可以加很多乖寶寶分數。"
+  },
+  {
+   "id": "snow_globe",
+   "name": "雪花水晶球",
+   "price": 0,
+   "sellPrice": 2500,
+   "color": "#a0d0f0",
+   "desc": "搖一搖，裡面的聖誕村就下雪了。"
+  },
+  {
+   "id": "santa_hat",
+   "name": "聖誕帽",
+   "price": 8000,
+   "sellPrice": 3000,
+   "color": "#d0302a",
+   "desc": "戴上去心情就很好。"
+  },
+  {
+   "id": "golden_bell",
+   "name": "黃金鈴鐺",
+   "price": 0,
+   "sellPrice": 5000,
+   "color": "#ffd21f",
+   "desc": "叮鈴鈴——傳說中雪橇上的鈴鐺。"
+  },
+  {
+   "id": "gift_box",
+   "name": "神秘禮物盒",
+   "price": 0,
+   "sellPrice": 0,
+   "color": "#e04a5a",
+   "desc": "在背包裡使用：打開看看裡面是什麼。"
+  }
+ ]
+}

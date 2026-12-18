@@ -1,0 +1,109 @@
+{
+ "items": [
+  {
+   "id": "cheese",
+   "name": "起司",
+   "input": "milk",
+   "need": 2,
+   "days": 1
+  },
+  {
+   "id": "yarn",
+   "name": "毛線",
+   "input": "wool",
+   "need": 2,
+   "days": 1
+  },
+  {
+   "id": "truffle_oil",
+   "name": "松露油",
+   "input": "truffle",
+   "need": 2,
+   "days": 2
+  },
+  {
+   "id": "mayo",
+   "name": "美乃滋",
+   "input": "egg",
+   "need": 1,
+   "days": 1
+  },
+  {
+   "id": "butter",
+   "name": "奶油",
+   "input": "milk",
+   "need": 1,
+   "days": 1
+  },
+  {
+   "id": "wine",
+   "name": "葡萄酒",
+   "input": "grape",
+   "need": 3,
+   "days": 3
+  },
+  {
+   "id": "pickles",
+   "name": "醃黃瓜",
+   "input": "cucumber",
+   "need": 2,
+   "days": 2
+  },
+  {
+   "id": "black_tea",
+   "name": "紅茶",
+   "input": "springtea",
+   "need": 2,
+   "days": 1
+  },
+  {
+   "id": "roast_coffee",
+   "name": "烘焙咖啡豆",
+   "input": "coffee",
+   "need": 2,
+   "days": 1
+  },
+  {
+   "id": "chocolate",
+   "name": "巧克力",
+   "input": "cocoa",
+   "need": 2,
+   "days": 2
+  },
+  {
+   "id": "flour",
+   "name": "麵粉",
+   "input": "wheat",
+   "need": 2,
+   "days": 1
+  },
+  {
+   "id": "rice_bag",
+   "name": "白米",
+   "input": "rice",
+   "need": 2,
+   "days": 1
+  },
+  {
+   "id": "dried_mushroom",
+   "name": "香菇乾",
+   "input": "shiitake",
+   "need": 3,
+   "days": 2
+  },
+  {
+   "id": "smoked_fish",
+   "name": "燻鮭魚",
+   "input": "salmon",
+   "need": 1,
+   "days": 2
+  },
+  {
+   "id": "beer",
+   "name": "啤酒",
+   "input": "hops",
+   "need": 3,
+   "days": 3
+  }
+ ]
+}

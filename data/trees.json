@@ -1,0 +1,59 @@
+{
+ "rules": {
+  "growDays": 6,
+  "every": 2,
+  "yield_": 3,
+  "maxStock": 9,
+  "slots": 8
+ },
+ "items": [
+  {
+   "id": "cherry",
+   "name": "櫻桃樹",
+   "fruit": "cherry",
+   "season": "spring",
+   "saplingPrice": 1500,
+   "color": "#e0304a"
+  },
+  {
+   "id": "peach",
+   "name": "水蜜桃樹",
+   "fruit": "peach",
+   "season": "summer",
+   "saplingPrice": 2200,
+   "color": "#ffb0a0"
+  },
+  {
+   "id": "lemon",
+   "name": "檸檬樹",
+   "fruit": "lemon",
+   "season": "summer",
+   "saplingPrice": 1800,
+   "color": "#ffe040"
+  },
+  {
+   "id": "pear",
+   "name": "水梨樹",
+   "fruit": "pear",
+   "season": "autumn",
+   "saplingPrice": 2000,
+   "color": "#d8d070"
+  },
+  {
+   "id": "persimmon",
+   "name": "柿子樹",
+   "fruit": "persimmon",
+   "season": "autumn",
+   "saplingPrice": 2400,
+   "color": "#ff8a2a"
+  },
+  {
+   "id": "orange",
+   "name": "橘子樹",
+   "fruit": "orange",
+   "season": "winter",
+   "saplingPrice": 2600,
+   "color": "#ffa020"
+  }
+ ]
+}

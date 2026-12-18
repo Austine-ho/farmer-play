@@ -1,0 +1,368 @@
+{
+ "ratio": 1.7,
+ "bonus": 60,
+ "items": [
+  {
+   "id": "salad",
+   "name": "田園沙拉",
+   "needs": {
+    "cabbage": 1,
+    "tomato": 1
+   }
+  },
+  {
+   "id": "veg_soup",
+   "name": "蔬菜湯",
+   "needs": {
+    "turnip": 1,
+    "potato": 1,
+    "carrot": 1
+   }
+  },
+  {
+   "id": "fries",
+   "name": "黃金薯條",
+   "needs": {
+    "potato": 2
+   }
+  },
+  {
+   "id": "strawberry_jam",
+   "name": "草莓果醬",
+   "needs": {
+    "strawberry": 3
+   }
+  },
+  {
+   "id": "tomato_pasta",
+   "name": "番茄義大利麵",
+   "needs": {
+    "tomato": 2,
+    "egg": 1
+   }
+  },
+  {
+   "id": "corn_soup",
+   "name": "玉米濃湯",
+   "needs": {
+    "corn": 2,
+    "milk": 1
+   }
+  },
+  {
+   "id": "pumpkin_pie",
+   "name": "南瓜派",
+   "needs": {
+    "pumpkin": 1,
+    "egg": 1,
+    "milk": 1
+   }
+  },
+  {
+   "id": "omelet",
+   "name": "歐姆蛋",
+   "needs": {
+    "egg": 2,
+    "milk": 1
+   }
+  },
+  {
+   "id": "pudding",
+   "name": "雞蛋布丁",
+   "needs": {
+    "egg": 1,
+    "milk": 1
+   }
+  },
+  {
+   "id": "cheese_pizza",
+   "name": "起司披薩",
+   "needs": {
+    "cheese": 1,
+    "tomato": 1
+   }
+  },
+  {
+   "id": "mushroom_risotto",
+   "name": "蘑菇燉飯",
+   "needs": {
+    "shiitake": 2,
+    "kingoyster": 1,
+    "milk": 1
+   }
+  },
+  {
+   "id": "truffle_pasta",
+   "name": "松露義大利麵",
+   "needs": {
+    "truffle": 1,
+    "egg": 1,
+    "cheese": 1
+   }
+  },
+  {
+   "id": "grilled_fish",
+   "name": "烤魚",
+   "needs": {
+    "bass": 1,
+    "herb": 1
+   }
+  },
+  {
+   "id": "sashimi",
+   "name": "生魚片拼盤",
+   "needs": {
+    "tuna": 1,
+    "salmon": 1
+   }
+  },
+  {
+   "id": "seafood_hotpot",
+   "name": "海鮮火鍋",
+   "needs": {
+    "kingcrab": 1,
+    "whiteshrimp": 2,
+    "clam": 2,
+    "cabbage": 1
+   }
+  },
+  {
+   "id": "shrimp_tempura",
+   "name": "炸蝦天婦羅",
+   "needs": {
+    "grassshrimp": 2,
+    "egg": 1
+   }
+  },
+  {
+   "id": "crab_feast",
+   "name": "清蒸大閘蟹",
+   "needs": {
+    "hairycrab": 2
+   }
+  },
+  {
+   "id": "clam_chowder",
+   "name": "蛤蜊巧達湯",
+   "needs": {
+    "clam": 3,
+    "milk": 1,
+    "potato": 1
+   }
+  },
+  {
+   "id": "grape_juice",
+   "name": "葡萄汁",
+   "needs": {
+    "grape": 3
+   }
+  },
+  {
+   "id": "blueberry_muffin",
+   "name": "藍莓馬芬",
+   "needs": {
+    "blueberry": 2,
+    "egg": 1,
+    "milk": 1
+   }
+  },
+  {
+   "id": "coffee_latte",
+   "name": "拿鐵咖啡",
+   "needs": {
+    "coffee": 2,
+    "milk": 1
+   }
+  },
+  {
+   "id": "hot_cocoa",
+   "name": "熱可可",
+   "needs": {
+    "cocoa": 2,
+    "milk": 1
+   }
+  },
+  {
+   "id": "sweet_potato_roast",
+   "name": "烤地瓜",
+   "needs": {
+    "sweetpotato": 2
+   }
+  },
+  {
+   "id": "carrot_cake",
+   "name": "紅蘿蔔蛋糕",
+   "needs": {
+    "carrot": 2,
+    "egg": 1,
+    "milk": 1
+   }
+  },
+  {
+   "id": "watermelon_ice",
+   "name": "西瓜冰",
+   "needs": {
+    "watermelon": 1
+   }
+  },
+  {
+   "id": "chili_hotpot",
+   "name": "麻辣鍋",
+   "needs": {
+    "chili": 3,
+    "cabbage": 1,
+    "shiitake": 1
+   }
+  },
+  {
+   "id": "sunflower_cookies",
+   "name": "葵花籽餅乾",
+   "needs": {
+    "sunflower": 2,
+    "egg": 1
+   }
+  },
+  {
+   "id": "tea_set",
+   "name": "春茶套組",
+   "needs": {
+    "springtea": 3
+   }
+  },
+  {
+   "id": "apple_pie",
+   "name": "黃金蘋果派",
+   "needs": {
+    "goldapple": 1,
+    "egg": 1,
+    "milk": 1
+   }
+  },
+  {
+   "id": "rainbow_parfait",
+   "name": "彩虹星聖代",
+   "needs": {
+    "rainbowstar": 1,
+    "milk": 1,
+    "wildberry": 1
+   }
+  },
+  {
+   "id": "garlic_bread",
+   "name": "香蒜麵包",
+   "needs": {
+    "garlic": 1,
+    "flour": 1
+   }
+  },
+  {
+   "id": "fried_rice",
+   "name": "蛋炒飯",
+   "needs": {
+    "rice_bag": 1,
+    "egg": 1,
+    "leek": 1
+   }
+  },
+  {
+   "id": "peach_tart",
+   "name": "蜜桃塔",
+   "needs": {
+    "peach": 2,
+    "flour": 1,
+    "butter": 1
+   }
+  },
+  {
+   "id": "lemonade",
+   "name": "檸檬汁",
+   "needs": {
+    "lemon": 2,
+    "honey": 1
+   }
+  },
+  {
+   "id": "cherry_cake",
+   "name": "櫻桃蛋糕",
+   "needs": {
+    "cherry": 3,
+    "flour": 1,
+    "egg": 1
+   }
+  },
+  {
+   "id": "eel_rice",
+   "name": "鰻魚飯",
+   "needs": {
+    "eel": 1,
+    "rice_bag": 1
+   }
+  },
+  {
+   "id": "octopus_balls",
+   "name": "章魚燒",
+   "needs": {
+    "octopus": 1,
+    "flour": 1
+   }
+  },
+  {
+   "id": "sushi_platter",
+   "name": "壽司拼盤",
+   "needs": {
+    "tuna": 1,
+    "rice_bag": 1,
+    "seaweed": 1
+   }
+  },
+  {
+   "id": "beet_soup",
+   "name": "甜菜濃湯",
+   "needs": {
+    "beet": 2,
+    "potato": 1
+   }
+  },
+  {
+   "id": "lotus_tea",
+   "name": "蓮花蜜茶",
+   "needs": {
+    "lotus": 1,
+    "honey": 1
+   }
+  },
+  {
+   "id": "ginseng_soup",
+   "name": "人蔘菇菇湯",
+   "needs": {
+    "ginseng": 1,
+    "shiitake": 2
+   }
+  },
+  {
+   "id": "peanut_toast",
+   "name": "花生厚片",
+   "needs": {
+    "peanut": 2,
+    "flour": 1
+   }
+  },
+  {
+   "id": "spinach_quiche",
+   "name": "菠菜鹹派",
+   "needs": {
+    "spinach": 2,
+    "egg": 1,
+    "cheese": 1
+   }
+  },
+  {
+   "id": "orange_marmalade",
+   "name": "橘子果醬",
+   "needs": {
+    "orange": 3,
+    "honey": 1
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "items": [
+  {
+   "id": "bicycle",
+   "name": "腳踏車",
+   "price": 1500,
+   "speedMultiplier": 1.5,
+   "harvestRadius": 0,
+   "travelFactor": 0.7,
+   "color": "#d04a3a"
+  },
+  {
+   "id": "motorbike",
+   "name": "機車",
+   "price": 6000,
+   "speedMultiplier": 2.1,
+   "harvestRadius": 0,
+   "travelFactor": 0.45,
+   "color": "#d04a3a"
+  },
+  {
+   "id": "car",
+   "name": "汽車",
+   "price": 20000,
+   "speedMultiplier": 2.8,
+   "harvestRadius": 0,
+   "travelFactor": 0.2,
+   "color": "#d04a3a"
+  },
+  {
+   "id": "harvester",
+   "name": "終極吸塵採收車",
+   "price": 80000,
+   "speedMultiplier": 3.2,
+   "harvestRadius": 3,
+   "travelFactor": 0.1,
+   "color": "#d04a3a"
+  },
+  {
+   "id": "trex",
+   "name": "暴龍坐騎",
+   "price": 0,
+   "speedMultiplier": 2.6,
+   "harvestRadius": 0,
+   "travelFactor": 0.3,
+   "color": "#7a5a3a",
+   "hidden": true
+  }
+ ]
+}
